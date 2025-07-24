@@ -1,0 +1,70 @@
+build:
+  parts:
+    - repo: config
+      source: local
+    - branch: 18.0
+      repo: dynapps-apps/dyn_account_settings
+      source: dynapps
+    - branch: 18.0
+      repo: dynapps-apps/dyn_block_uninstall
+      source: dynapps
+    - branch: 18.0
+      repo: dynapps-apps/dyn_healthcheck
+      source: dynapps
+    - branch: 18.0
+      repo: dynapps-apps/dynapps-analytics
+      source: dynapps
+    - branch: 18.0
+      repo: dynapps-apps/dyn_export_settings
+      source: dynapps
+    - branch: 18.0
+      repo: dynapps-apps/dyn_website_environment
+      source: dynapps
+    - repo: parts/custom
+      source: local
+      test_enabled: true
+    - branch: 18.0
+      repo: odoo/odoo.git
+      source: dynapps
+    - branch: 18.0
+      repo: odoo/enterprise.git
+      source: dynapps
+    - branch: 18.0
+      repo: odoo/odoo-themes.git
+      source: dynapps
+    - branch: 18.0
+      repo: oca/account-financial-reporting.git
+      source: dynapps
+    - branch: 18.0
+      repo: oca/account-financial-tools.git
+      source: dynapps
+    - branch: 18.0
+      repo: oca/account-invoicing.git
+      source: dynapps
+    - branch: 18.0
+      repo: oca/partner-contact.git
+      source: dynapps
+    - branch: 18.0
+      repo: oca/queue.git
+      source: dynapps
+    - branch: 18.0
+      repo: oca/reporting-engine.git
+      source: dynapps
+    - branch: 18.0
+      repo: oca/server-env.git
+      source: dynapps
+    - branch: 18.0
+      repo: oca/server-tools.git
+      source: dynapps
+    - branch: 18.0
+      repo: oca/server-ux.git
+      source: dynapps
+    - branch: 18.0
+      repo: oca/web.git
+      source: dynapps
+    - branch: 18.0
+      repo: verticals/skeleton-oca-missing-modules.git
+      source: dynapps
+    - repo: parts/oca_pull
+      source: local
+version: 0.0.4

@@ -1,0 +1,8 @@
+# Do NOT update manually; changes here will be overwritten by Copier
+-r parts/odoo/odoo/requirements.txt
+-r requirements.txt
+coverage
+odoo_test_helper
+pydevd-odoo
+
+# Add testing dependencies here
