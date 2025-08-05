@@ -51,6 +51,9 @@ build:
       repo: oca/reporting-engine.git
       source: dynapps
     - branch: 18.0
+      repo: oca/server-backend.git
+      source: dynapps
+    - branch: 18.0
       repo: oca/server-env.git
       source: dynapps
     - branch: 18.0

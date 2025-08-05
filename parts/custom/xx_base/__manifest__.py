@@ -8,6 +8,7 @@
     "depends": [
         "auditlog",
         "base",
+        "base_user_role",
         "dyn_analytics",
         "dyn_block_uninstall",
         "dyn_export_settings",
