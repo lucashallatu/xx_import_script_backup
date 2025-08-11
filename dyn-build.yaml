@@ -70,4 +70,9 @@ build:
       source: dynapps
     - repo: parts/oca_pull
       source: local
+config:
+  odoo:
+    module_change_auto_install:
+      disabled_modules: []
+      enabled: true
 version: 0.0.4

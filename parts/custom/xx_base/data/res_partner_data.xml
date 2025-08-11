@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo noupdate="1">
+    <record id="base.main_partner" model="res.partner">
+        <field name="active">True</field>
+        <field name="additional_info" />
+        <field name="autopost_bills">ask</field>
+        <field name="buyer_id" eval="False" />
+        <field name="category_id" eval="[]" />
+        <field name="channel_ids" eval="[]" />
+        <field name="citizen_identification" />
+        <field name="city">Antwerpen</field>
+        <field name="color">0</field>
+        <field name="company_id" eval="False" />
+        <field name="company_name" />
+        <field name="company_registry" />
+        <field name="company_type">company</field>
+        <field name="country_id" ref="base.be" />
+        <field name="credit_limit">0.0</field>
+        <field name="debit_limit">0.0</field>
+        <field name="display_invoice_edi_format">True</field>
+        <field name="display_invoice_template_pdf_report_id">False</field>
+        <field name="email">info@antwerpmanagementschool.be</field>
+        <field name="employee">False</field>
+        <field name="followup_reminder_type">automatic</field>
+        <field name="followup_responsible_id" eval="False" />
+        <field name="function" />
+        <field name="ignore_abnormal_invoice_amount">False</field>
+        <field name="ignore_abnormal_invoice_date">False</field>
+        <field
+            name="image_1920"
+            type="base64"
+            file="xx_base/static/img/main_partner.png"
+        />
+        <field name="industry_id" eval="False" />
+        <field name="invoice_edi_format_store" />
+        <field name="invoice_template_pdf_report_id" eval="False" />
+        <field name="invoice_warn">no-message</field>
+        <field name="is_coa_installed">True</field>
+        <field name="is_company">True</field>
+        <field name="iso20022_lei" />
+        <field name="lang">en_US</field>
+        <field name="message_bounce">0</field>
+        <field name="mobile" />
+        <field name="name">Antwerp Management School</field>
+        <field name="online_partner_information" />
+        <field name="parent_id" eval="False" />
+        <field name="partner_gid">0</field>
+        <field name="partner_latitude">0.0</field>
+        <field name="partner_longitude">0.0</field>
+        <field name="peppol_eas">0208</field>
+        <field name="phone">+32 (0)3 2654738</field>
+        <field name="phone_mobile_search" />
+        <field name="property_purchase_currency_id" eval="False" />
+        <field name="purchase_warn">no-message</field>
+        <field name="receipt_reminder_email">False</field>
+        <field name="ref" />
+        <field name="reminder_date_before_receipt">1</field>
+        <field name="signup_type" />
+        <field name="sla_ids" eval="[]" />
+        <field name="starred_message_ids" eval="[]" />
+        <field name="state_id" ref="base.state_be_1" />
+        <field name="street">Boogkeers 5</field>
+        <field name="street2" />
+        <field name="title" eval="False" />
+        <field name="trust">normal</field>
+        <field name="type">contact</field>
+        <field name="use_partner_credit_limit">False</field>
+        <field name="user_id" eval="False" />
+        <field name="vat">BE0899382713</field>
+        <field name="vies_valid">False</field>
+        <field name="website" />
+        <field name="zip">2000</field>
+    </record>
+</odoo>

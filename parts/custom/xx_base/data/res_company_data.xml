@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo noupdate="1">
+    <function model="res.company" name="_dyn_export_load_chart_template">
+        <value eval="ref('base.main_company')" />
+        <value>be_comp</value>
+    </function>
+    <record id="base.main_company" model="res.company">
+        <field name="account_fiscal_country_id" ref="base.be" />
+        <field name="account_folder_id" eval="False" />
+        <field name="account_opening_date">2025-01-01</field>
+        <field
+            name="account_peppol_contact_email"
+        >info@antwerpmanagementschool.be</field>
+        <field name="account_peppol_phone_number">+32 (0)3 2654738</field>
+        <field name="account_representative_id" eval="False" />
+        <field name="account_storno">False</field>
+        <field name="account_tax_periodicity">monthly</field>
+        <field name="account_tax_periodicity_reminder_day">7</field>
+        <field name="account_use_credit_limit">False</field>
+        <field name="active">True</field>
+        <field name="anglo_saxon_accounting">False</field>
+        <field name="autopost_bills">True</field>
+        <field name="bank_account_code_prefix">550</field>
+        <field name="cash_account_code_prefix">570</field>
+        <field name="contract_expiration_notice_period">7</field>
+        <field name="currency_interval_unit">manually</field>
+        <field name="currency_provider">ecb</field>
+        <field name="deferred_expense_amount_computation_method">month</field>
+        <field name="deferred_revenue_amount_computation_method">month</field>
+        <field name="display_invoice_amount_total_words">False</field>
+        <field name="display_invoice_tax_company_currency">True</field>
+        <field
+            name="document_spreadsheet_folder_id"
+            ref="documents_spreadsheet.document_spreadsheet_folder"
+        />
+        <field name="documents_account_settings">False</field>
+        <field
+            name="documents_hr_contracts_tags"
+            eval="[Command.link(ref('documents_hr_contract.documents_hr_tag_contracts'))]"
+        />
+        <field name="documents_hr_folder" ref="documents_hr.document_hr_folder" />
+        <field name="documents_hr_settings">False</field>
+        <field name="documents_product_settings">False</field>
+        <field name="email_primary_color">#000000</field>
+        <field name="email_secondary_color">#875A7B</field>
+        <field name="employee_properties_definition">[]</field>
+        <field name="expects_chart_of_accounts">True</field>
+        <field name="external_report_layout_id" eval="False" />
+        <field name="extract_bank_statement_digitalization_mode">no_send</field>
+        <field name="extract_in_invoice_digitalization_mode">manual_send</field>
+        <field name="extract_out_invoice_digitalization_mode">manual_send</field>
+        <field name="extract_single_line_per_tax">True</field>
+        <field name="fiscalyear_last_day">31</field>
+        <field name="fiscalyear_last_month">12</field>
+        <field name="font">Lato</field>
+        <field name="generate_deferred_expense_entries_method">on_validation</field>
+        <field name="generate_deferred_revenue_entries_method">on_validation</field>
+        <field name="hr_presence_control_attendance">False</field>
+        <field name="hr_presence_control_email">False</field>
+        <field name="hr_presence_control_email_amount">0</field>
+        <field name="hr_presence_control_ip">False</field>
+        <field name="hr_presence_control_ip_list" />
+        <field name="hr_presence_control_login">True</field>
+        <field name="iap_enrich_auto_done">True</field>
+        <field name="iso20022_initiating_party_name">Antwerp Management School</field>
+        <field name="iso20022_orgid_id">BE0899382713</field>
+        <field name="iso20022_orgid_issr">KBO-BCE</field>
+        <field name="layout_background">Blank</field>
+        <field name="message_partner_ids" eval="[]" />
+        <field name="paperformat_id" ref="base.paperformat_euro" />
+        <field name="parent_path">1/</field>
+        <field name="partner_id" ref="base.main_partner" />
+        <field name="po_double_validation">one_step</field>
+        <field name="po_double_validation_amount">5000.0</field>
+        <field name="po_lead">0.0</field>
+        <field name="po_lock">edit</field>
+        <field name="predict_bill_product">False</field>
+        <field name="primary_color" />
+        <field
+            name="product_folder_id"
+            ref="documents_product.document_product_folder"
+        />
+        <field name="product_tag_ids" eval="[]" />
+        <field name="qr_code">False</field>
+        <field name="resource_calendar_id" ref="resource.resource_calendar_std" />
+        <field name="secondary_color" />
+        <field name="sequence">0</field>
+        <field name="sign_invoice">False</field>
+        <field name="signing_user" eval="False" />
+        <field name="snailmail_color">True</field>
+        <field name="snailmail_cover">False</field>
+        <field name="snailmail_duplex">False</field>
+        <field name="tax_calculation_rounding_method">round_per_line</field>
+        <field name="tax_exigibility">False</field>
+        <field name="terms_type">plain</field>
+        <field name="totals_below_sections">True</field>
+        <field name="transfer_account_code_prefix">580</field>
+        <field name="vat_check_vies">False</field>
+        <field name="work_permit_expiration_notice_period">60</field>
+    </record>
+    <function model="res.company" name="_dyn_export_fix_currency">
+        <value eval="ref('base.main_company')" />
+        <value eval="ref('base.EUR')" />
+    </function>
+    <function model="res.company" name="_dyn_export_fix_account_price_include">
+        <value eval="ref('base.main_company')" />
+        <value>tax_excluded</value>
+    </function>
+    <function model="res.company" name="_dyn_export_fix_check_account_audit_trail">
+        <value eval="ref('base.main_company')" />
+        <value eval="False" />
+    </function>
+</odoo>

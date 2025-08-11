@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo noupdate="1">
+    <function model="res.config.settings" name="create">
+        <value
+            model="res.config.settings"
+            eval="dict(obj().default_get(list(obj().fields_get())),
+**{
+'account_default_credit_limit': 0.0,
+'auth_signup_reset_password': True,
+'auth_signup_template_user_id': obj().env.ref('base.template_portal_user_id').id,
+'auth_signup_uninvited': 'b2c',
+'default_purchase_method': 'receive',
+'deletion_delay': 30,
+'digest_emails': True,
+'digest_id': obj().env.ref('digest.digest_digest_default').id,
+'disable_redirect_firebase_dynamic_link': False,
+'enable_ocn': True,
+'external_email_server_default': False,
+'google_gmail_client_identifier': '',
+'group_analytic_accounting': True,
+'group_cash_rounding': False,
+'group_fiscal_year': False,
+'group_multi_currency': True,
+'group_product_pricelist': True,
+'group_product_variant': False,
+'group_sale_delivery_address': False,
+'group_send_reminder': True,
+'group_show_purchase_receipts': False,
+'group_show_sale_receipts': False,
+'group_stock_packaging': False,
+'group_uom': False,
+'group_warning_account': False,
+'group_warning_purchase': False,
+'hr_employee_self_edit': False,
+'lock_confirmed_po': False,
+'pay_invoices_online': True,
+'product_volume_volume_in_cubic_feet': '0',
+'product_weight_in_lbs': '0',
+'restrict_template_rendering': True,
+'sfu_server_url': '',
+'show_effect': True,
+'tenor_content_filter': 'low',
+'tenor_gif_limit': 8,
+'twilio_account_sid': '',
+'unsplash_app_id': '',
+'use_invoice_terms': False,
+'use_po_lead': False,
+'use_twilio_rtc_servers': False,
+'user_default_rights': True,
+'web_app_name': '',
+'xx_base_module_name': 'xx_base',
+})"
+        />
+    </function>
+    <function model="res.config.settings" name="execute">
+        <value
+            model="res.config.settings"
+            eval="obj().search([], order='id desc', limit=1).id"
+        />
+    </function>
+</odoo>
