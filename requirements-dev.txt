@@ -6,3 +6,4 @@ odoo_test_helper
 pydevd-odoo
 
 # Add testing dependencies here
+responses==0.23.*
