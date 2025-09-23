@@ -95,6 +95,7 @@
         "iap",
         "iap_extract",
         "iap_mail",
+        "impersonate_login",
         "knowledge",
         "l10n_be",
         "l10n_be_coda",

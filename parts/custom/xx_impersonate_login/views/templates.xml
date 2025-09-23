@@ -1,0 +1,33 @@
+<odoo>
+    <template
+        id="impersonate_banner"
+        name="Impersonate Banner"
+        inherit_id="website.layout"
+    >
+        <xpath expr="//body" position="inside">
+            <t t-if="request.session.impersonate_from_uid">
+                <div id="impersonate_banner_wrapper">
+                    <span id="impersonate_banner">
+                        <t t-out="request.env.user.name" />
+                    </span>
+                </div>
+            </t>
+        </xpath>
+    </template>
+    <template id="user_dropdown" inherit_id="portal.user_dropdown">
+        <xpath expr="//div[@id='o_logout_divider']" position="before">
+            <t t-if="request.session.impersonate_from_uid">
+                <div id="o_logout_divider" class="dropdown-divider" />
+                <a
+                    t-attf-href="/impersonate/back_to_origin_login"
+                    role="menuitem"
+                    id="o_impersonate_logout"
+                    class="dropdown-item ps-3"
+                >
+                    <i class="fa fa-fw fa-sign-out me-1 small text-muted" /> Exit
+                    impersonate
+                </a>
+            </t>
+        </xpath>
+    </template>
+</odoo>

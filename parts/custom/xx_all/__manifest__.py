@@ -5,9 +5,7 @@
     "website": "https://www.dynapps.eu",
     "category": "Hidden",
     "license": "LGPL-3",
-    "depends": [
-        "xx_base",
-    ],
+    "depends": ["xx_base", "xx_impersonate_login"],
     "installable": True,
     "dyn_required": True,
 }

@@ -1,0 +1,17 @@
+<odoo>
+    <record id="view_users_form" model="ir.ui.view">
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form" />
+        <field name="priority">99</field>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='access_rights']//group" position="after">
+                <group
+                    string="Impersonate"
+                    groups="base.group_erp_manager,base.group_system"
+                >
+                    <field name="xx_allowed_user_types" />
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

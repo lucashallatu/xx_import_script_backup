@@ -1,0 +1,9 @@
+<odoo>
+    <record model="res.groups" id="group_impersonate_login">
+        <field name="name">Impersonate Portal Users</field>
+        <field
+            name="users"
+            eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"
+        />
+    </record>
+</odoo>
