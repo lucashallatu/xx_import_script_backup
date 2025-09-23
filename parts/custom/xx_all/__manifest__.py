@@ -9,6 +9,7 @@
         "xx_base",
         "xx_contacts",
         "xx_impersonate_login",
+        "xx_sale",
     ],
     "installable": True,
     "dyn_required": True,
