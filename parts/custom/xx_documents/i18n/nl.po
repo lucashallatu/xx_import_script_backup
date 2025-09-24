@@ -1,0 +1,93 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* xx_documents
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-24 08:31+0000\n"
+"PO-Revision-Date: 2025-09-24 08:31+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: xx_documents
+#: model_terms:ir.ui.view,arch_db:xx_documents.portal_my_home_administration
+msgid "Access your documents"
+msgstr "Bekijk jouw documenten"
+
+#. module: xx_documents
+#: model_terms:ir.ui.view,arch_db:xx_documents.portal_my_administration
+#: model_terms:ir.ui.view,arch_db:xx_documents.portal_my_home_administration
+#: model_terms:ir.ui.view,arch_db:xx_documents.portal_my_home_menu_administration
+msgid "Administration"
+msgstr "Administratie"
+
+#. module: xx_documents
+#: model:ir.model,name:xx_documents.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: xx_documents
+#: model:ir.model,name:xx_documents.model_documents_document
+msgid "Document"
+msgstr ""
+
+#. module: xx_documents
+#: model_terms:ir.ui.view,arch_db:xx_documents.portal_my_administration
+msgid "Download"
+msgstr ""
+
+#. module: xx_documents
+#: model_terms:ir.ui.view,arch_db:xx_documents.document_view_kanban
+msgid "Edit portal visibility"
+msgstr "Zichtbaarheid portaal aanpassen"
+
+#. module: xx_documents
+#: model:ir.model.fields,field_description:xx_documents.field_documents_document__xx_folder_name
+msgid "Folder name"
+msgstr ""
+
+#. module: xx_documents
+#. odoo-python
+#: code:addons/xx_documents/controllers/portal.py:0
+#: model_terms:ir.ui.view,arch_db:xx_documents.portal_my_administration
+msgid "Name"
+msgstr "Naam"
+
+#. module: xx_documents
+#: model:ir.model.fields,field_description:xx_documents.field_documents_document__xx_name_no_extension
+msgid "Name (no extension)"
+msgstr "Naam (geen extensie)"
+
+#. module: xx_documents
+#: model_terms:ir.ui.view,arch_db:xx_documents.portal_my_administration
+msgid "Other"
+msgstr "Andere"
+
+#. module: xx_documents
+#. odoo-javascript
+#: code:addons/xx_documents/static/src/components/documents_details_panel/documents_details_panel.xml:0
+msgid "Publish in Portal"
+msgstr "Publiceren in portaal"
+
+#. module: xx_documents
+#: model:ir.model.fields,field_description:xx_documents.field_documents_document__xx_publish_in_portal
+msgid "Publish in portal"
+msgstr "Publiceren in portaal’"
+
+#. module: xx_documents
+#: model_terms:ir.ui.view,arch_db:xx_documents.portal_my_administration
+msgid "There are currently no administration documents for your account."
+msgstr "Er zijn momenteel geen administratie documenten voor je account."
+
+#. module: xx_documents
+#. odoo-python
+#: code:addons/xx_documents/controllers/portal.py:0
+#: model_terms:ir.ui.view,arch_db:xx_documents.portal_my_administration
+msgid "Updated on"
+msgstr "Bijgewerkt op"

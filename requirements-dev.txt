@@ -7,3 +7,4 @@ pydevd-odoo
 
 # Add testing dependencies here
 responses==0.23.*
+websocket-client

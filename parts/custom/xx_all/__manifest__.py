@@ -8,6 +8,7 @@
     "depends": [
         "xx_base",
         "xx_contacts",
+        "xx_documents",
         "xx_impersonate_login",
         "xx_sale",
     ],

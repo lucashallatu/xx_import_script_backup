@@ -1,0 +1,26 @@
+.portal-visibility-toggle {
+    .o_boolean_toggle {
+        padding: 0;
+        height: 21px;
+        input[type="checkbox"] {
+            display: none;
+        }
+
+        label {
+            cursor: pointer;
+
+            &::before {
+                font: normal normal normal 14px / 1 FontAwesome;
+                font-weight: 400;
+                content: "\f070";
+                color: #dc3545;
+            }
+        }
+
+        // When checked
+        input[type="checkbox"]:checked + label::before {
+            content: "\f06e";
+            color: #000000;
+        }
+    }
+}

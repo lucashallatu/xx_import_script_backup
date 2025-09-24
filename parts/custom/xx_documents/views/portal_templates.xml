@@ -1,0 +1,103 @@
+<odoo>
+    <template id="portal_my_home_administration" inherit_id="portal.portal_my_home">
+        <xpath expr="//div[hasclass('o_portal_docs')]" position="inside">
+            <t t-call="portal.portal_docs_entry">
+                <t
+                    t-set="icon"
+                    t-value="'/xx_documents/static/src/img/documents_pile.svg'"
+                />
+                <t t-set="title">Administration</t>
+                <t t-set="url" t-value="'/my/administration'" />
+                <t t-set="text">Access your documents</t>
+                <t t-set="placeholder_count" t-value="'administration_count'" />
+            </t>
+        </xpath>
+    </template>
+
+    <template id="portal_my_administration" name="My Administration">
+        <t t-call="portal.portal_layout">
+            <t t-set="breadcrumbs_searchbar" t-value="True" />
+            <t t-call="portal.portal_searchbar">
+                <t t-set="title">Administration</t>
+            </t>
+            <t t-if="not administration_documents">
+                <p>There are currently no administration documents for your account.</p>
+            </t>
+            <t t-if="administration_documents" t-call="portal.portal_table">
+                <t t-set="classes" t-value="'table-hover'" />
+                <thead>
+                    <tr class="active">
+                        <th>Name</th>
+                        <th>Updated on</th>
+                        <th class="text-center">Download</th>
+                    </tr>
+                </thead>
+                <t t-foreach="grouped_administration_documents" t-as="documents">
+                    <tbody>
+                        <tr class="table-light">
+                            <th colspan="3">
+                                <span
+                                    t-if="documents[0].folder_id"
+                                    t-out="documents[0].folder_id.name"
+                                />
+                                <span t-else="">Other</span>
+                            </th>
+                        </tr>
+                    </tbody>
+                    <tbody>
+                        <t t-foreach="documents" t-as="document">
+                            <tr>
+                                <td>
+                                    <a
+                                        class="download-link"
+                                        t-if="document.sudo()"
+                                        t-att-href="document.sudo().get_portal_download_url()"
+                                    >
+                                        <span t-field="document.xx_name_no_extension" />
+                                    </a>
+                                </td>
+                                <td>
+                                    <span t-field="document.write_date" />
+                                </td>
+                                <td class="text-center">
+                                    <a
+                                        class="download-link"
+                                        t-if="document.sudo()"
+                                        t-att-href="document.sudo().get_portal_download_url()"
+                                    >
+                                        <i class="fa fa-download fa-fw" />
+                                    </a>
+                                </td>
+                            </tr>
+                        </t>
+                    </tbody>
+                </t>
+            </t>
+        </t>
+    </template>
+
+    <template
+        id="portal_my_home_menu_administration"
+        name="Portal Menu : Administration"
+        inherit_id="portal.portal_breadcrumbs"
+        priority="99"
+    >
+        <xpath expr="//ol[hasclass('o_portal_submenu')]" position="inside">
+            <li
+                t-if="page_name == 'Administration' or document"
+                t-attf-class="breadcrumb-item #{'active ' if not document else ''}"
+            >
+                <a
+                    t-if="document"
+                    t-attf-href="/my/commissions?{{ keep_query() }}"
+                >Administration
+                </a>
+                <t t-else="">Administration</t>
+            </li>
+            <li t-if="document" class="breadcrumb-item active">
+                <span t-field="document.name" />
+                Administration
+            </li>
+        </xpath>
+    </template>
+</odoo>

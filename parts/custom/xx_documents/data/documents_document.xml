@@ -1,0 +1,8 @@
+<odoo noupdate="1">
+    <record id="document_contacts_folder" model="documents.document" forcecreate="1">
+        <field name="type">folder</field>
+        <field name="access_internal">edit</field>
+        <field name="name">Contacts</field>
+        <field name="is_pinned_folder">True</field>
+    </record>
+</odoo>
