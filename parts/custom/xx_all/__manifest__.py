@@ -11,6 +11,7 @@
         "xx_documents",
         "xx_impersonate_login",
         "xx_sale",
+        "xx_survey",
     ],
     "installable": True,
     "dyn_required": True,

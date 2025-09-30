@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <menuitem
+        name="Settings"
+        id="menu_survey_settings"
+        parent="survey.menu_surveys"
+        sequence="99"
+    />
+
+    <menuitem
+        name="Binary Types"
+        id="menu_survey_settings_binary_types"
+        action="action_survey_settings_binary_types"
+        parent="menu_survey_settings"
+        sequence="2"
+    />
+</odoo>

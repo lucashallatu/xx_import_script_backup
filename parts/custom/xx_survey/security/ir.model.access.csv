@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_xx_survey_question_binary_type,access_xx_survey_question_binary_type,model_xx_survey_question_binary_type,base.group_user,1,1,1,1
+access_xx_survey_user_input_line_binary,access_xx_survey_user_input_line_binary,model_xx_survey_user_input_line_binary,base.group_user,1,1,1,0

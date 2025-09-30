@@ -1,0 +1,265 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* xx_survey
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-25 10:25+0000\n"
+"PO-Revision-Date: 2025-09-25 10:25+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: xx_survey
+#. odoo-python
+#: code:addons/xx_survey/models/survey_question.py:0
+msgid " and "
+msgstr " en "
+
+#. module: xx_survey
+#. odoo-python
+#: code:addons/xx_survey/models/survey_user_input_line.py:0
+msgid "%s File(s)"
+msgstr "%s Bestand(en)"
+
+#. module: xx_survey
+#: model_terms:ir.ui.view,arch_db:xx_survey.survey_question_form_inherit_question_type_binary
+msgid "<i class=\"fa fa-upload fa-2x\" title=\"upload\"/> Upload binary"
+msgstr "<i class=\"fa fa-upload fa-2x\" title=\"upload\"/> Upload bestand"
+
+#. module: xx_survey
+#: model_terms:ir.ui.view,arch_db:xx_survey.survey_user_input_line_view_form_inherit_question_type_binary
+msgid "<strong>Filename: </strong>"
+msgstr "<strong>Bestandsnaam: </strong>"
+
+#. module: xx_survey
+#: model_terms:ir.ui.view,arch_db:xx_survey.survey_user_input_line_view_form_inherit_question_type_binary
+msgid "<strong>MIME Type: </strong>"
+msgstr ""
+
+#. module: xx_survey
+#: model_terms:ir.ui.view,arch_db:xx_survey.survey_user_input_line_view_form_inherit_question_type_binary
+msgid "<strong>Size: </strong>"
+msgstr "<strong>Grootte: </strong>"
+
+#. module: xx_survey
+#. odoo-python
+#: code:addons/xx_survey/models/survey_question.py:0
+msgid "A file cannot exceed {} MB in size."
+msgstr "Een bestand mag niet groter zijn dan {} MB."
+
+#. module: xx_survey
+#: model_terms:ir.actions.act_window,help:xx_survey.action_survey_settings_binary_types
+msgid "Add, remove or edit binary types to be allowed on survey questions."
+msgstr ""
+"Bestandstypes toevoegen, verwijderen of bewerken die zijn toegestaan in "
+"enquêtevragen."
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_survey_question__xx_allowed_filemimetypes
+msgid "Allowed Filetypes"
+msgstr "Toegestane bestandsformaten"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_survey_user_input_line__answer_type
+msgid "Answer Type"
+msgstr "Antwoordsoort"
+
+#. module: xx_survey
+#: model:ir.model.fields.selection,name:xx_survey.selection__survey_question__question_type__binary
+#: model:ir.model.fields.selection,name:xx_survey.selection__survey_user_input_line__answer_type__binary
+msgid "Binary"
+msgstr "Binair"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_question_binary_type__binary_type
+msgid "Binary Type"
+msgstr "Bestandstype"
+
+#. module: xx_survey
+#: model:ir.actions.act_window,name:xx_survey.action_survey_settings_binary_types
+#: model:ir.ui.menu,name:xx_survey.menu_survey_settings_binary_types
+msgid "Binary Types"
+msgstr "Bestandstypes"
+
+#. module: xx_survey
+#: model:ir.model.fields,help:xx_survey.field_survey_question__xx_allowed_filemimetypes
+msgid "Choose the allowed filetype(s)"
+msgstr "Kies het/de toegelaten bestandsforma(a)t(en)"
+
+#. module: xx_survey
+#: model_terms:ir.ui.view,arch_db:xx_survey.survey_user_input_line_view_form_inherit_question_type_binary
+msgid "Contact image"
+msgstr "Contact afbeelding"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_question_binary_type__create_uid
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_user_input_line_binary__create_uid
+msgid "Created by"
+msgstr "Aangemaakt door"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_question_binary_type__create_date
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_user_input_line_binary__create_date
+msgid "Created on"
+msgstr "Aangemaakt op"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_question_binary_type__display_name
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_user_input_line_binary__display_name
+msgid "Display Name"
+msgstr "Weergavenaam"
+
+#. module: xx_survey
+#: model_terms:ir.ui.view,arch_db:xx_survey.survey_user_input_line_view_form_inherit_question_type_binary
+msgid "Document"
+msgstr "Bestand"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_user_input_line_binary__filename
+msgid "Filename"
+msgstr "Bestandsnaam"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_question_binary_type__id
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_user_input_line_binary__id
+msgid "ID"
+msgstr ""
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_user_input_line_binary__input_line_id
+msgid "Input Line"
+msgstr ""
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_user_input_line_binary__is_binary_image
+msgid "Is Binary Image"
+msgstr "Is Binary afbeelding"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_question_binary_type__write_uid
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_user_input_line_binary__write_uid
+msgid "Last Updated by"
+msgstr "Laatst bijgewerkt door"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_question_binary_type__write_date
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_user_input_line_binary__write_date
+msgid "Last Updated on"
+msgstr "Laatst bijgewerkt op"
+
+#. module: xx_survey
+#: model:ir.model.fields,help:xx_survey.field_xx_survey_question_binary_type__binary_type
+msgid "MIME type of the binary file"
+msgstr "MIME type van het bestand"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_survey_question__xx_max_filesize
+msgid "Max Filesize"
+msgstr "Maximum bestandsgrootte"
+
+#. module: xx_survey
+#: model:ir.model.fields,help:xx_survey.field_survey_question__xx_max_filesize
+msgid ""
+"Maximum filesize per file, expressed in MB. Set to 0 to allow any size."
+msgstr ""
+"Maximale bestandsgrootte per bestand, uitgedrukt in MB. Vul 0 in om geen "
+"limiet in te stellen."
+
+#. module: xx_survey
+#: model:ir.model.fields.selection,name:xx_survey.selection__survey_user_input_line__answer_type__multi_binary
+msgid "Multi: Binary"
+msgstr "Multi: Binair"
+
+#. module: xx_survey
+#: model:ir.model.fields.selection,name:xx_survey.selection__survey_question__question_type__multi_binary
+msgid "Multiple: Binary"
+msgstr "Meerdere: Binair"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_question_binary_type__name
+msgid "Name"
+msgstr "Naam"
+
+#. module: xx_survey
+#: model_terms:ir.actions.act_window,help:xx_survey.action_survey_settings_binary_types
+msgid "No binary types yet!"
+msgstr "Nog geen bestandstypes!"
+
+#. module: xx_survey
+#. odoo-python
+#: code:addons/xx_survey/models/survey_question.py:0
+msgid "Only files with extension(s) {} are allowed."
+msgstr "Enkel bestanden met extensie(s) {} zijn toegestaan."
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_survey_question__question_type
+msgid "Question Type"
+msgstr "Soort vraag"
+
+#. module: xx_survey
+#: model:ir.ui.menu,name:xx_survey.menu_survey_settings
+msgid "Settings"
+msgstr "Instellingen"
+
+#. module: xx_survey
+#: model:ir.model,name:xx_survey.model_survey_question
+msgid "Survey Question"
+msgstr "Enquêtevraag"
+
+#. module: xx_survey
+#: model:ir.model,name:xx_survey.model_xx_survey_question_binary_type
+msgid "Survey Question Binary Type"
+msgstr "Enquêtevraag Binair Type"
+
+#. module: xx_survey
+#: model:ir.model,name:xx_survey.model_survey_user_input
+msgid "Survey User Input"
+msgstr "Enquête gebruikersinvoer"
+
+#. module: xx_survey
+#: model:ir.model,name:xx_survey.model_survey_user_input_line
+msgid "Survey User Input Line"
+msgstr "Enquête gebruikers invoerregel"
+
+#. module: xx_survey
+#: model:ir.model,name:xx_survey.model_xx_survey_user_input_line_binary
+#: model_terms:ir.ui.view,arch_db:xx_survey.view_survey_user_input_line_binary_form
+msgid "Survey User Input Line Binary"
+msgstr ""
+
+#. module: xx_survey
+#. odoo-python
+#: code:addons/xx_survey/models/survey_user_input_line.py:0
+msgid "The answer must be in the right type"
+msgstr "Het antwoord moet van het juiste type zijn"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_user_input_line_binary__value_binary
+msgid "Value Binary"
+msgstr "Binaire waarde"
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_user_input_line_binary__value_binary_size
+msgid "Value Binary Size"
+msgstr ""
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_xx_survey_user_input_line_binary__value_binary_type
+msgid "Value Binary Type"
+msgstr ""
+
+#. module: xx_survey
+#: model:ir.model.fields,field_description:xx_survey.field_survey_user_input_line__xx_answer_binary_ids
+msgid "Xx Answer Binary"
+msgstr ""
+
+#. module: xx_survey
+#: model_terms:ir.ui.view,arch_db:xx_survey.survey_user_input_line_view_form_inherit_question_type_binary
+msgid "bytes"
+msgstr ""

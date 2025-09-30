@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record model="ir.actions.act_window" id="action_survey_settings_binary_types">
+        <field name="name">Binary Types</field>
+        <field name="res_model">xx.survey.question.binary.type</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_empty_folder">
+            No binary types yet!
+          </p>
+            <p>
+            Add, remove or edit binary types to be allowed on survey questions.
+          </p>
+        </field>
+    </record>
+</odoo>
