@@ -1,0 +1,96 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sale_layout_category_hide_detail
+# 	* xx_sale_layout_category_hide_detail
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-01 10:49+0000\n"
+"PO-Revision-Date: 2025-10-01 10:49+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_layout_category_hide_detail
+#: model:ir.model,name:sale_layout_category_hide_detail.model_account_move_line
+msgid "Journal Item"
+msgstr "Boekingsregel"
+
+#. module: xx_sale_layout_category_hide_detail
+#: model:ir.model,name:xx_sale_layout_category_hide_detail.model_sale_order_template_line
+msgid "Quotation Template Line"
+msgstr "Offertesjabloonregel"
+
+#. module: sale_layout_category_hide_detail
+#: model:ir.model,name:sale_layout_category_hide_detail.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Verkooporderregel"
+
+#. modules: sale_layout_category_hide_detail,
+#. xx_sale_layout_category_hide_detail
+#: model:ir.model.fields,field_description:sale_layout_category_hide_detail.field_account_move_line__show_details
+#: model:ir.model.fields,field_description:sale_layout_category_hide_detail.field_sale_order_line__show_details
+#: model:ir.model.fields,field_description:xx_sale_layout_category_hide_detail.field_sale_order_template_line__xx_show_details
+msgid "Show Details"
+msgstr "Toon details"
+
+#. modules: sale_layout_category_hide_detail,
+#. xx_sale_layout_category_hide_detail
+#: model:ir.model.fields,field_description:sale_layout_category_hide_detail.field_account_move_line__show_line_amount
+#: model:ir.model.fields,field_description:sale_layout_category_hide_detail.field_sale_order_line__show_line_amount
+#: model:ir.model.fields,field_description:xx_sale_layout_category_hide_detail.field_sale_order_template_line__xx_show_line_amount
+msgid "Show Line Amount"
+msgstr "Toon regel bedrag"
+
+#. modules: sale_layout_category_hide_detail,
+#. xx_sale_layout_category_hide_detail
+#: model:ir.model.fields,field_description:sale_layout_category_hide_detail.field_account_move_line__show_section_subtotal
+#: model:ir.model.fields,field_description:sale_layout_category_hide_detail.field_sale_order_line__show_section_subtotal
+#: model:ir.model.fields,field_description:xx_sale_layout_category_hide_detail.field_sale_order_template_line__xx_show_section_subtotal
+msgid "Show Section Subtotal"
+msgstr "Toon sectie subtotaal"
+
+#. modules: sale_layout_category_hide_detail,
+#. xx_sale_layout_category_hide_detail
+#: model:ir.model.fields,field_description:sale_layout_category_hide_detail.field_account_move_line__show_subtotal
+#: model:ir.model.fields,field_description:sale_layout_category_hide_detail.field_sale_order_line__show_subtotal
+#: model:ir.model.fields,field_description:xx_sale_layout_category_hide_detail.field_sale_order_template_line__xx_show_subtotal
+msgid "Show Subtotal"
+msgstr "Toon subtotaal"
+
+#. module: sale_layout_category_hide_detail
+#: model_terms:ir.ui.view,arch_db:sale_layout_category_hide_detail.report_saleorder_document_hide_detail
+#: model_terms:ir.ui.view,arch_db:sale_layout_category_hide_detail.sale_order_portal_content_hide_detail
+msgid "Subtotal"
+msgstr "Subtotaal"
+
+#. module: sale_layout_category_hide_detail
+#. odoo-javascript
+#: code:addons/sale_layout_category_hide_detail/static/src/js/boolean_fa_icon_widget.esm.js:0
+msgid "Switch to: details hidden"
+msgstr "Verander naar: details verborgen"
+
+#. module: sale_layout_category_hide_detail
+#. odoo-javascript
+#: code:addons/sale_layout_category_hide_detail/static/src/js/boolean_fa_icon_widget.esm.js:0
+msgid "Switch to: details shown"
+msgstr "Verander naar: details getoond"
+
+#. module: sale_layout_category_hide_detail
+#. odoo-javascript
+#: code:addons/sale_layout_category_hide_detail/static/src/js/boolean_fa_icon_widget.esm.js:0
+msgid "Toggle"
+msgstr ""
+
+#. modules: sale_layout_category_hide_detail,
+#. xx_sale_layout_category_hide_detail
+#: model:ir.model.fields,help:sale_layout_category_hide_detail.field_account_move_line__show_section_subtotal
+#: model:ir.model.fields,help:sale_layout_category_hide_detail.field_sale_order_line__show_section_subtotal
+#: model:ir.model.fields,help:xx_sale_layout_category_hide_detail.field_sale_order_template_line__xx_show_section_subtotal
+msgid "Uncheck this if you want to hide the subtotal on section part"
+msgstr "Schakel dit uit als u het subtotaal op sectieonderdeel wilt verbergen"

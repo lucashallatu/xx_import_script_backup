@@ -57,6 +57,9 @@ build:
       repo: oca/reporting-engine.git
       source: dynapps
     - branch: 18.0
+      repo: oca/sale-reporting.git
+      source: dynapps
+    - branch: 18.0
       repo: oca/server-auth.git
       source: dynapps
     - branch: 18.0

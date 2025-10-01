@@ -12,6 +12,7 @@
         "xx_documents",
         "xx_impersonate_login",
         "xx_sale",
+        "xx_sale_layout_category_hide_detail",
         "xx_survey",
     ],
     "installable": True,

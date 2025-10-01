@@ -135,6 +135,7 @@
         "server_environment",
         "server_environment_ir_config_parameter",
         "sale",
+        "sale_layout_category_hide_detail",
         "sale_management",
         "sign",
         "sms",
