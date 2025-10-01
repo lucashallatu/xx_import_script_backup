@@ -45,6 +45,9 @@ build:
       repo: oca/crm.git
       source: dynapps
     - branch: 18.0
+      repo: oca/mail.git
+      source: dynapps
+    - branch: 18.0
       repo: oca/partner-contact.git
       source: dynapps
     - branch: 18.0
@@ -58,6 +61,9 @@ build:
       source: dynapps
     - branch: 18.0
       repo: oca/server-backend.git
+      source: dynapps
+    - branch: 18.0
+      repo: oca/server-brand.git
       source: dynapps
     - branch: 18.0
       repo: oca/server-env.git
