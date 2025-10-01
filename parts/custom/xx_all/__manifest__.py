@@ -6,6 +6,7 @@
     "category": "Hidden",
     "license": "LGPL-3",
     "depends": [
+        "xx_admission",
         "xx_base",
         "xx_contacts",
         "xx_documents",

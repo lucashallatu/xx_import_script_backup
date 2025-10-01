@@ -1,0 +1,32 @@
+<odoo noupdate="1">
+    <record id="admission_stage_open_application" model="project.task.type">
+        <field name="sequence">1</field>
+        <field name="xx_for_admission" eval="True" />
+        <field name="name">Open Application</field>
+    </record>
+    <record id="admission_stage_assessment" model="project.task.type">
+        <field name="sequence">5</field>
+        <field name="xx_for_admission" eval="True" />
+        <field name="name">Assessment</field>
+    </record>
+    <record id="admission_stage_proposal" model="project.task.type">
+        <field name="sequence">10</field>
+        <field name="xx_for_admission" eval="True" />
+        <field name="name">Proposal (Offer)</field>
+    </record>
+    <record id="admission_stage_registration" model="project.task.type">
+        <field name="sequence">15</field>
+        <field name="xx_for_admission" eval="True" />
+        <field name="name">Registration</field>
+    </record>
+    <record id="admission_stage_enrollment" model="project.task.type">
+        <field name="sequence">20</field>
+        <field name="xx_for_admission" eval="True" />
+        <field name="name">Enrollment</field>
+    </record>
+    <record id="admission_stage_deferred" model="project.task.type">
+        <field name="sequence">25</field>
+        <field name="xx_for_admission" eval="True" />
+        <field name="name">Deferred</field>
+    </record>
+</odoo>

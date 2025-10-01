@@ -1,0 +1,82 @@
+<odoo>
+    <record id="open_view_admission_all" model="ir.actions.act_window">
+        <field name="name">Admissions</field>
+        <field name="path">admission</field>
+        <field name="res_model">project.project</field>
+        <field name="domain">[('xx_is_admission', '=', True)]</field>
+        <field
+            name="context"
+        >{'default_xx_is_admission': True, 'xx_admission_mode': True}</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="view_id" ref="project.view_project_kanban" />
+        <field name="search_view_id" ref="project.view_project_project_filter" />
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No admissions found. Let's create one!
+            </p>
+            <p>
+                Create admissions to organize your tasks. Define a different workflow for each
+                admission.
+            </p>
+        </field>
+    </record>
+
+    <record id="open_view_admission_all_group_stage" model="ir.actions.act_window">
+        <field name="name">Admissions</field>
+        <field name="res_model">project.project</field>
+        <field
+            name="context"
+        >{'default_xx_is_admission': True, 'xx_admission_mode': True}</field>
+        <field name="domain">[('xx_is_admission', '=', True)]</field>
+        <field name="view_mode">kanban,list,form,calendar,activity</field>
+        <field name="view_id" ref="project.view_project_kanban" />
+        <field name="search_view_id" ref="project.view_project_project_filter" />
+        <field name="target">main</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No admissions found. Let's create one!
+            </p>
+            <p>
+                Admissions contain tasks on the same topic, and each has its own dashboard.
+            </p>
+        </field>
+    </record>
+
+    <record id="edit_project" model="ir.ui.view">
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="project.edit_project" />
+        <field name="priority" eval="99" />
+        <field name="arch" type="xml">
+            <xpath expr="//group[group[field[@name='label_tasks']]]" position="inside">
+                <group>
+                    <field name="xx_admission_tag_completion_id" />
+                    <field name="xx_admission_fee_required" />
+                    <field
+                        name="xx_admission_fee_product_id"
+                        invisible="not xx_admission_fee_required"
+                    />
+                    <field
+                        name="xx_admission_tag_paid_id"
+                        invisible="not xx_admission_fee_required"
+                    />
+                </group>
+            </xpath>
+            <xpath expr="//notebook//page[@name='description']" position="before">
+                <page
+                    name="admission_flow"
+                    string="Admission Flow"
+                    invisibsle="not xx_is_admission"
+                >
+                    <field name="xx_admission_management_line_ids">
+                        <list editable="bottom">
+                            <field name="sequence" widget="handle" />
+                            <field name="survey_id" />
+                            <field name="admission_tag_open_survey_id" />
+                            <field name="admission_tag_survey_filled_id" />
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

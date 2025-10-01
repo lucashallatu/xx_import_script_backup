@@ -1,0 +1,245 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* xx_admission
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-30 10:27+0000\n"
+"PO-Revision-Date: 2025-09-30 10:27+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: xx_admission
+#: model:ir.model.fields.selection,name:xx_admission.selection__survey_survey__survey_type__admission
+msgid "Admission"
+msgstr "Admissie"
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.edit_project
+msgid "Admission Flow"
+msgstr "Admissie flow"
+
+#. module: xx_admission
+#: model:ir.model,name:xx_admission.model_xx_admission_management_line
+msgid "Admission Management Line"
+msgstr "Admissie beheerlijn"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_project_project__xx_admission_management_line_ids
+msgid "Admission Management Lines"
+msgstr "Admissie beheerlijnen"
+
+#. module: xx_admission
+#: model:ir.model,name:xx_admission.model_xx_admission_tag
+msgid "Admission Tag"
+msgstr "Admissie label"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_project_project__xx_admission_fee_product_id
+msgid "Admission fee product"
+msgstr "Admissie kost product"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_project_project__xx_admission_fee_required
+msgid "Admission fee required?"
+msgstr "Admissiekost vereist?"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_project_project__xx_admission_tag_completion_id
+msgid "Admission label that signifies completion"
+msgstr "Admission label dat voltooiing aangeeft"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_project_project__xx_admission_tag_paid_id
+msgid "Admission label to set when admission fee is paid"
+msgstr "Admission label dat gezet wordt nadat de admission fee betaald is"
+
+#. module: xx_admission
+#: model:ir.actions.act_window,name:xx_admission.open_view_admission_all
+#: model:ir.actions.act_window,name:xx_admission.open_view_admission_all_group_stage
+#: model:ir.ui.menu,name:xx_admission.menu_main_admission
+#: model:ir.ui.menu,name:xx_admission.menu_projects
+#: model:ir.ui.menu,name:xx_admission.menu_projects_group_stage
+msgid "Admissions"
+msgstr "Admissies"
+
+#. module: xx_admission
+#: model_terms:ir.actions.act_window,help:xx_admission.open_view_admission_all_group_stage
+msgid ""
+"Admissions contain tasks on the same topic, and each has its own dashboard."
+msgstr ""
+
+#. module: xx_admission
+#: model:project.task.type,name:xx_admission.admission_stage_assessment
+msgid "Assessment"
+msgstr ""
+
+#. module: xx_admission
+#: model_terms:ir.actions.act_window,help:xx_admission.open_view_admission_all
+msgid ""
+"Create admissions to organize your tasks. Define a different workflow for each\n"
+"                admission."
+msgstr ""
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__create_uid
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_tag__create_uid
+msgid "Created by"
+msgstr "Aangemaakt door"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__create_date
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_tag__create_date
+msgid "Created on"
+msgstr "Aangemaakt op"
+
+#. module: xx_admission
+#: model:project.task.type,name:xx_admission.admission_stage_deferred
+msgid "Deferred"
+msgstr "Uitgesteld"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__display_name
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_tag__display_name
+msgid "Display Name"
+msgstr "Weergavenaam"
+
+#. module: xx_admission
+#: model:project.task.type,name:xx_admission.admission_stage_enrollment
+msgid "Enrollment"
+msgstr "Ingeschreven"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__id
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_tag__id
+msgid "ID"
+msgstr ""
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_project_project__xx_is_admission
+#: model:ir.model.fields,field_description:xx_admission.field_project_task__xx_is_admission
+msgid "Is Admission"
+msgstr "Is aanvraag"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__admission_tag_open_survey_id
+msgid "Label to open survey"
+msgstr "Label om enquête te openen"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__admission_tag_survey_filled_id
+msgid "Label to set once survey filled in"
+msgstr "Label om in te stellen zodra enquête is ingevuld"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__write_uid
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_tag__write_uid
+msgid "Last Updated by"
+msgstr "Laatst bijgewerkt door"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__write_date
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_tag__write_date
+msgid "Last Updated on"
+msgstr "Laatst bijgewerkt op"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_tag__name
+msgid "Name"
+msgstr "Naam"
+
+#. module: xx_admission
+#: model_terms:ir.actions.act_window,help:xx_admission.open_view_admission_all
+#: model_terms:ir.actions.act_window,help:xx_admission.open_view_admission_all_group_stage
+msgid "No admissions found. Let's create one!"
+msgstr ""
+
+#. module: xx_admission
+#: model:project.task.type,name:xx_admission.admission_stage_open_application
+msgid "Open Application"
+msgstr "Open aanvragen"
+
+#. module: xx_admission
+#: model:ir.model,name:xx_admission.model_project_project
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__project_id
+msgid "Project"
+msgstr ""
+
+#. module: xx_admission
+#: model:project.task.type,name:xx_admission.admission_stage_proposal
+msgid "Proposal (Offer)"
+msgstr "Voorstel (aanbod)"
+
+#. module: xx_admission
+#: model:project.task.type,name:xx_admission.admission_stage_registration
+msgid "Registration"
+msgstr "Registratie"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__sequence
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_tag__sequence
+msgid "Sequence"
+msgstr "Volgorde"
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.quick_create_task_form
+#: model_terms:ir.ui.view,arch_db:xx_admission.view_task_form2
+msgid "Student"
+msgstr ""
+
+#. module: xx_admission
+#: model:ir.model,name:xx_admission.model_survey_survey
+#: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__survey_id
+msgid "Survey"
+msgstr "Enquête"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_survey_survey__survey_type
+msgid "Survey Type"
+msgstr "Enquêtetype"
+
+#. module: xx_admission
+#: model:ir.model,name:xx_admission.model_survey_user_input
+msgid "Survey User Input"
+msgstr "Enquête gebruikersinvoer"
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.view_task_form2
+msgid "Surveys"
+msgstr "Enquêtes"
+
+#. module: xx_admission
+#: model:ir.model,name:xx_admission.model_project_task
+msgid "Task"
+msgstr "Taak"
+
+#. module: xx_admission
+#: model:ir.model,name:xx_admission.model_project_task_type
+msgid "Task Stage"
+msgstr "Taak fase"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_project_task__name
+msgid "Title"
+msgstr "Titel"
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_project_task_type__xx_for_admission
+msgid "Xx For Admission"
+msgstr ""
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_survey_user_input__xx_project_task_id
+msgid "Xx Project Task"
+msgstr ""
+
+#. module: xx_admission
+#: model:ir.model.fields,field_description:xx_admission.field_project_task__xx_survey_user_input_ids
+msgid "Xx Survey User Input"
+msgstr ""

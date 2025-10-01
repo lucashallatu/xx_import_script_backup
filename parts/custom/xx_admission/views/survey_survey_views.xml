@@ -1,0 +1,19 @@
+<odoo>
+    <record id="survey_survey_view_form" model="ir.ui.view">
+        <field name="model">survey.survey</field>
+        <field name="inherit_id" ref="survey.survey_survey_view_form" />
+        <field name="priority" eval="99" />
+        <field name="arch" type="xml">
+            <xpath
+                expr="//header//button[@name='action_start_session']"
+                position="attributes"
+            >
+                <attribute
+                    name="invisible"
+                    add="survey_type == 'admission'"
+                    separator=" or "
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>

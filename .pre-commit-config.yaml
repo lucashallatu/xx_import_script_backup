@@ -63,6 +63,7 @@ repos:
     hooks:
       - id: oca-checks-odoo-module
       - id: oca-checks-po
+        args: ["--fix"]
   - repo: local
     hooks:
       - id: prettier
