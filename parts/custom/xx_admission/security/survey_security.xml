@@ -1,0 +1,33 @@
+<odoo noupdate="1">
+    <record id="survey.survey_user_input_rule_survey_manager" model="ir.rule">
+        <!-- @formatter:off -->
+        <field
+            name="domain_force"
+        >[('survey_id.survey_type', 'in', ('assessment', 'custom', 'live_session', 'survey', 'admission'))]</field>
+        <!-- @formatter:on -->
+    </record>
+    <record id="survey.survey_user_input_line_rule_survey_manager" model="ir.rule">
+        <!-- @formatter:off -->
+        <field
+            name="domain_force"
+        >[('survey_id.survey_type', 'in', ('assessment', 'custom', 'live_session', 'survey', 'admission'))]</field>
+        <!-- @formatter:on -->
+    </record>
+    <record id="survey.survey_user_input_rule_survey_user" model="ir.rule">
+        <!-- @formatter:off -->
+        <field name="domain_force">[
+            '&amp;',
+            ('survey_id.survey_type', 'in', ('assessment', 'custom', 'live_session', 'survey', 'admission')),
+            '|', ('survey_id.restrict_user_ids', 'in', user.id),
+            ('survey_id.restrict_user_ids', '=', False)]</field>
+        <!-- @formatter:on -->
+    </record>
+    <record id="survey.survey_user_input_line_rule_survey_user" model="ir.rule">
+        <!-- @formatter:off -->
+        <field name="domain_force">[
+            '&amp;', ('survey_id.survey_type', 'in', ('assessment', 'custom', 'live_session', 'survey', 'admission')),
+            '|', ('survey_id.restrict_user_ids', 'in', user.id),
+                 ('survey_id.restrict_user_ids', '=', False)]</field>
+        <!-- @formatter:on -->
+    </record>
+</odoo>

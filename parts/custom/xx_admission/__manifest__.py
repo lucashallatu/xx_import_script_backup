@@ -10,11 +10,13 @@
     ],
     "data": [
         "security/ir.model.access.csv",
+        "security/survey_security.xml",
         "data/data.xml",
         "views/project_project_views.xml",
         "views/project_menus.xml",
         "views/project_task_views.xml",
         "views/survey_survey_views.xml",
+        "views/survey_user_views.xml",
     ],
     "installable": True,
 }

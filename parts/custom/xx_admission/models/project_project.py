@@ -27,6 +27,8 @@ class Project(models.Model):
         res = super().create(vals_list)
         admission_mode = self.env.context.get("xx_admission_mode", False)
         if admission_mode:
-            task_types = self.env["project.task.type"].search([("xx_for_admission", "=", True)])
+            task_types = (
+                self.env["project.task.type"].sudo().search([("xx_for_admission", "=", True)])
+            )
             res.type_ids = task_types
         return res

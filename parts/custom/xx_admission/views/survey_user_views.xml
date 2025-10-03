@@ -1,0 +1,9 @@
+<odoo>
+    <record id="survey.action_survey_user_input" model="ir.actions.act_window">
+        <!-- @formatter:off -->
+        <field
+            name="domain"
+        >[('survey_id.survey_type', 'in', ('assessment', 'custom', 'live_session', 'survey', 'admission'))]</field>
+        <!-- @formatter:on -->
+    </record>
+</odoo>
