@@ -14,6 +14,7 @@
         "xx_sale",
         "xx_sale_layout_category_hide_detail",
         "xx_survey",
+        "xx_survey_contact_generation",
     ],
     "installable": True,
     "dyn_required": True,

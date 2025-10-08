@@ -1,0 +1,58 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* xx_survey_contact_generation
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-02 09:51+0000\n"
+"PO-Revision-Date: 2025-10-02 09:51+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: xx_survey_contact_generation
+#: model:ir.model.fields,field_description:xx_survey_contact_generation.field_survey_question__xx_allowed_field_domain
+msgid "Allowed Field Domain"
+msgstr "Toegestaan velddomein"
+
+#. module: xx_survey_contact_generation
+#: model_terms:ir.ui.view,arch_db:xx_survey_contact_generation.survey_question_form
+msgid "Contact"
+msgstr ""
+
+#. module: xx_survey_contact_generation
+#: model:ir.model.fields,field_description:xx_survey_contact_generation.field_survey_question__xx_res_partner_field
+#: model:ir.model.fields,field_description:xx_survey_contact_generation.field_survey_question_answer__xx_res_partner_field
+msgid "Contact field"
+msgstr "Contact veld"
+
+#. module: xx_survey_contact_generation
+#: model:ir.model.fields,field_description:xx_survey_contact_generation.field_survey_question_answer__xx_res_partner_field_resource_ref
+msgid "Contact field value"
+msgstr "Contact veld waarde"
+
+#. module: xx_survey_contact_generation
+#: model:ir.model,name:xx_survey_contact_generation.model_survey_question_answer
+msgid "Survey Label"
+msgstr "Enquête label"
+
+#. module: xx_survey_contact_generation
+#: model:ir.model,name:xx_survey_contact_generation.model_survey_question
+msgid "Survey Question"
+msgstr "Enquêtevraag"
+
+#. module: xx_survey_contact_generation
+#: model:ir.model,name:xx_survey_contact_generation.model_survey_user_input
+msgid "Survey User Input"
+msgstr "Enquête gebruikersinvoer"
+
+#. module: xx_survey_contact_generation
+#. odoo-python
+#: code:addons/xx_survey_contact_generation/models/survey_user_input.py:0
+msgid "Survey results"
+msgstr "Resultaten van enquête"

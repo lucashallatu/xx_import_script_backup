@@ -1,0 +1,36 @@
+<odoo>
+    <record id="survey_question_form" model="ir.ui.view">
+        <field name="model">survey.question</field>
+        <field name="inherit_id" ref="survey.survey_question_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='comments_allowed']/.." position="after">
+                <group name="contact" string="Contact">
+                    <field
+                        name="xx_res_partner_field_id"
+                        options="{'no_create': True, 'no_open': True}"
+                        domain="xx_allowed_field_domain"
+                        readonly="question_type in ('matrix', 'binary', 'multi_binary')"
+                    />
+                    <field name="xx_allowed_field_domain" invisible="1" />
+                </group>
+            </xpath>
+            <xpath expr="//field[@name='suggested_answer_ids']" position="attributes">
+                <attribute
+                    name="context"
+                >{'default_question_id': id, 'default_xx_res_partner_field_id': xx_res_partner_field_id}</attribute>
+            </xpath>
+            <xpath
+                expr="//field[@name='suggested_answer_ids']//field[@name='value']"
+                position="after"
+            >
+                <field name="xx_res_partner_field_id" column_invisible="1" />
+                <field
+                    name="xx_res_partner_field_resource_ref"
+                    readonly="0"
+                    options="{'hide_model': True, 'no_create': True, 'no_edit': True, 'no_open': True}"
+                    column_invisible="not parent.xx_res_partner_field_id"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>
