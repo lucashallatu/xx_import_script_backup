@@ -1,0 +1,24 @@
+<odoo>
+    <record id="allocation_department_action" model="ir.actions.act_window">
+        <field name="name">Department Allocations</field>
+        <field name="res_model">xx.allocation.department</field>
+        <field name="view_mode">list</field>
+    </record>
+    <menuitem
+        id="menu_allocation_department_action"
+        action="allocation_department_action"
+        sequence="20"
+        parent="hr.menu_config_employee"
+    />
+
+    <record id="allocation_department_view_list" model="ir.ui.view">
+        <field name="name">allocation.department.view.list</field>
+        <field name="model">xx.allocation.department</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="name" width="1" />
+                <field name="default_percentage" widget="percentage" width="1" />
+            </list>
+        </field>
+    </record>
+</odoo>

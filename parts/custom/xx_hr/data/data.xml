@@ -1,0 +1,6 @@
+<odoo noupdate="1">
+    <record id="employee_label_academic" model="hr.employee.category">
+        <field name="name">Academic</field>
+        <field name="color" eval="3" />
+    </record>
+</odoo>

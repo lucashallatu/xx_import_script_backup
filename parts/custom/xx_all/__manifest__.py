@@ -10,6 +10,7 @@
         "xx_base",
         "xx_contacts",
         "xx_documents",
+        "xx_hr",
         "xx_impersonate_login",
         "xx_sale",
         "xx_sale_layout_category_hide_detail",

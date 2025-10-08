@@ -1,0 +1,40 @@
+<odoo>
+    <record id="view_employee_form" model="ir.ui.view">
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form" />
+        <field name="priority" eval="99" />
+        <field name="arch" type="xml">
+            <xpath expr="//div[field[@name='user_id']]" position="after">
+                <field
+                    name="xx_sd_worx_identifier"
+                    invisible="employee_type != 'employee'"
+                />
+                <field name="xx_contract_type_id" readonly="1" />
+            </xpath>
+            <xpath expr="//field[@name='category_ids']" position="after">
+                <field
+                    name="xx_employee_allocation_ids"
+                    invisible="%(xx_hr.employee_label_academic)d not in category_ids"
+                    required="%(xx_hr.employee_label_academic)d in category_ids"
+                    groups="hr.group_hr_user"
+                >
+                    <list editable="top">
+                        <field name="employee_id" column_invisible="1" />
+                        <field name="percentage" widget="percentage" />
+                        <field name="allocation_department_id" />
+                    </list>
+                </field>
+            </xpath>
+        </field>
+    </record>
+    <record id="view_employee_tree" model="ir.ui.view">
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_tree" />
+        <field name="priority" eval="99" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='department_id']" position="after">
+                <field name="xx_employee_allocation_ids" widget="many2many_tags" />
+            </xpath>
+        </field>
+    </record>
+</odoo>
