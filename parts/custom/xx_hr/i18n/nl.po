@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-07 07:39+0000\n"
-"PO-Revision-Date: 2025-10-07 07:39+0000\n"
+"POT-Creation-Date: 2025-10-14 19:16+0000\n"
+"PO-Revision-Date: 2025-10-14 19:16+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -17,8 +17,8 @@ msgstr ""
 
 #. module: xx_hr
 #: model:ir.model.fields,help:xx_hr.field_hr_employee__xx_employee_allocation_ids
-msgid "% allocation between research / faculty / citizenship & coaching"
-msgstr "% allocatie tussen research / faculty / citizenship & coaching"
+msgid "% allocation between research / teaching / citizenship & coaching"
+msgstr "% allocatie tussen research / teaching / citizenship & coaching"
 
 #. module: xx_hr
 #: model:ir.model,name:xx_hr.model_mail_activity_plan
@@ -27,8 +27,24 @@ msgstr "Activiteitenplan"
 
 #. module: xx_hr
 #: model:ir.model.fields,field_description:xx_hr.field_hr_employee__xx_employee_allocation_ids
+#: model_terms:ir.ui.view,arch_db:xx_hr.view_employee_filter
 msgid "Allocation"
 msgstr "Allocatie"
+
+#. module: xx_hr
+#: model:ir.model.fields,field_description:xx_hr.field_hr_employee__xx_allocation_department_ids
+msgid "Allocation Departments"
+msgstr "Allocatie afdelingen"
+
+#. module: xx_hr
+#: model_terms:ir.ui.view,arch_db:xx_hr.view_employee_filter
+msgid "Allocations"
+msgstr "Allocaties"
+
+#. module: xx_hr
+#: model:xx.allocation.department,name:xx_hr.allocation_department_citizenship_and_coaching
+msgid "Citizenship & Coaching"
+msgstr ""
 
 #. module: xx_hr
 #: model:ir.model.fields,field_description:xx_hr.field_hr_employee__xx_contract_type_id
@@ -125,6 +141,11 @@ msgid "Percentage"
 msgstr ""
 
 #. module: xx_hr
+#: model:xx.allocation.department,name:xx_hr.allocation_department_research
+msgid "Research"
+msgstr ""
+
+#. module: xx_hr
 #: model:ir.model.fields,field_description:xx_hr.field_hr_employee__xx_sd_worx_identifier
 msgid "SD Worx ID"
 msgstr ""
@@ -135,7 +156,12 @@ msgid "Select contract type for this plan"
 msgstr "Selecteer contractsoort voor dit plan"
 
 #. module: xx_hr
+#: model:xx.allocation.department,name:xx_hr.allocation_department_teaching
+msgid "Teaching"
+msgstr ""
+
+#. module: xx_hr
 #. odoo-python
 #: code:addons/xx_hr/models/hr_employee.py:0
-msgid "Total allocation percentage for employee %s should be 100%."
-msgstr "Totaal allocatiepercentage voor werknemer %s moet 100% zijn."
+msgid "Total allocation percentage for employee {} should be 100%."
+msgstr "Totaal allocatiepercentage voor werknemer {} moet 100% zijn."

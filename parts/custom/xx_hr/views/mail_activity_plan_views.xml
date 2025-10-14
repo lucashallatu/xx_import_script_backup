@@ -4,8 +4,10 @@
         <field name="inherit_id" ref="hr.mail_activity_plan_view_form_hr_employee" />
         <field name="priority" eval="99" />
         <field name="arch" type="xml">
-            <xpath expr="//group[@name='company_id']" position="inside">
-                <field name="xx_contract_type_ids" widget="many2many_tags" />
+            <xpath expr="//group[@name='group_plan_fields']" position="inside">
+                <group>
+                    <field name="xx_contract_type_ids" widget="many2many_tags" />
+                </group>
             </xpath>
         </field>
     </record>

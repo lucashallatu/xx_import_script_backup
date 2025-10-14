@@ -5,7 +5,7 @@ class EmployeeAllocation(models.Model):
     _name = "xx.employee.allocation"
     _description = "Employee Allocation"
 
-    employee_id = fields.Many2one(comodel_name="hr.employee")
+    employee_id = fields.Many2one(comodel_name="hr.employee", required=True, ondelete="cascade")
     allocation_department_id = fields.Many2one(
         comodel_name="xx.allocation.department", string="Department Allocation"
     )

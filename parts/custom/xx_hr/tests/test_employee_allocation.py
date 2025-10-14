@@ -28,6 +28,11 @@ class TestEmployeeAllocation(TransactionCase):
             }
         )
 
+        self.research = self.env.ref("xx_hr.allocation_department_research")
+        self.teaching = self.env.ref("xx_hr.allocation_department_teaching")
+        self.citizenship = self.env.ref("xx_hr.allocation_department_citizenship_and_coaching")
+        self.academic_tag = self.env.ref("xx_hr.employee_label_academic")
+
     def test_001_display_name(self):
         # Force recompute
         self.allocation._compute_display_name()
@@ -79,3 +84,14 @@ class TestEmployeeAllocation(TransactionCase):
         self.allocation.allocation_department_id = False
         self.allocation._onchange_allocation_department_id()
         self.assertEqual(self.allocation.percentage, 0.0)
+
+    def test_003_onchange_employee_allocation_ids(self):
+        self.employee.category_ids += self.academic_tag
+        self.employee._onchange_employee_allocation_ids()
+        allocations = self.employee.xx_employee_allocation_ids
+        self.assertEqual(len(allocations), 3)
+        self.assertSetEqual(
+            set(allocations.mapped("allocation_department_id")),
+            {self.research, self.teaching, self.citizenship},
+        )
+        self.assertEqual(sum(allocations.mapped("percentage")), 1.0)

@@ -3,4 +3,19 @@
         <field name="name">Academic</field>
         <field name="color" eval="3" />
     </record>
+    <record id="allocation_department_research" model="xx.allocation.department">
+        <field name="name">Research</field>
+        <field name="default_percentage" eval="0.2" />
+    </record>
+    <record
+        id="allocation_department_citizenship_and_coaching"
+        model="xx.allocation.department"
+    >
+        <field name="name">Citizenship &amp; Coaching</field>
+        <field name="default_percentage" eval="0.2" />
+    </record>
+    <record id="allocation_department_teaching" model="xx.allocation.department">
+        <field name="name">Teaching</field>
+        <field name="default_percentage" eval="0.6" />
+    </record>
 </odoo>

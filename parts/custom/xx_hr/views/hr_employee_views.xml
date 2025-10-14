@@ -37,4 +37,26 @@
             </xpath>
         </field>
     </record>
+    <record id="view_employee_filter" model="ir.ui.view">
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_filter" />
+        <field name="priority" eval="99" />
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='my_team']" position="before">
+                <filter
+                    name="allocations"
+                    string="Allocations"
+                    domain="[('xx_allocation_department_ids', '!=', False)]"
+                />
+            </xpath>
+            <xpath expr="//filter[@name='group_manager']" position="inside">
+                <filter
+                    name="group_allocation"
+                    string="Allocation"
+                    domain="[]"
+                    context="{'group_by': 'xx_allocation_department_ids'}"
+                />
+            </xpath>
+        </field>
+    </record>
 </odoo>

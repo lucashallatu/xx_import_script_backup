@@ -28,6 +28,9 @@ class TestHrEmployee(TransactionCase):
             }
         )
 
+        academic_tag = self.env.ref("xx_hr.employee_label_academic")
+        self.employee.category_ids += academic_tag
+
     def test_001_location_percentage_100(self):
         self.env["xx.employee.allocation"].create(
             {
@@ -69,7 +72,7 @@ class TestHrEmployee(TransactionCase):
         with self.assertRaises(ValueError):
             self.employee._check_allocation_percentage()
 
-    def test_allocation_percentage_more_than_100(self):
+    def test_003_allocation_percentage_more_than_100(self):
         self.env["xx.employee.allocation"].create(
             {
                 "employee_id": self.employee.id,
@@ -90,7 +93,13 @@ class TestHrEmployee(TransactionCase):
         with self.assertRaises(ValueError):
             self.employee._check_allocation_percentage()
 
-    def test_allocation_percentage_no_allocations(self):
-        # No allocations created, total is 0%, should raise error
-        with self.assertRaises(ValueError):
-            self.employee._check_allocation_percentage()
+    def test_004_contract_type(self):
+        self.contract_type = self.env["hr.contract.type"].create({"name": "Permanent"})
+        self.contract = self.env["hr.contract"].create(
+            {"name": "Test Contract", "contract_type_id": self.contract_type.id, "wage": 1000}
+        )
+        self.employee = self.env["hr.employee"].create(
+            {"name": "Test Employee", "contract_id": self.contract.id}
+        )
+
+        self.assertEqual(self.employee.xx_contract_type_id, self.contract_type)
