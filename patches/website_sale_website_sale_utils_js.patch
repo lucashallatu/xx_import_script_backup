@@ -1,0 +1,28 @@
+Subject: [PATCH] website_sale_website_sale_utils_js
+---
+Index: addons/website_sale/static/src/js/website_sale_utils.js
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/addons/website_sale/static/src/js/website_sale_utils.js b/addons/website_sale/static/src/js/website_sale_utils.js
+--- a/addons/website_sale/static/src/js/website_sale_utils.js	(revision fb27059536d77a26874e6bf9d743b9aa4ecc9522)
++++ b/addons/website_sale/static/src/js/website_sale_utils.js	(date 1760435799628)
+@@ -102,7 +102,7 @@
+             $(this)
+                 .toggleClass('fa fa-warning', !data.cart_quantity)
+                 .attr('title', data.warning)
+-                .text(data.cart_quantity || '')
++                .html('<i class="fa fa-check-circle" aria-hidden="true" style="height: 12px; width: 12px;"/>')
+                 .removeClass('o_mycart_zoom_animation')
+                 .dequeue();
+         });
+@@ -119,7 +119,7 @@
+ function showCartNotification(callService, props, options = {}) {
+     // Show the notification about the cart
+     if (props.lines) {
+-        callService("cartNotificationService", "add", _t("Item(s) added to your cart"), {
++        callService("cartNotificationService", "add", _t("Item(s) added to your selection"), {
+             lines: props.lines,
+             currency_id: props.currency_id,
+             ...options,

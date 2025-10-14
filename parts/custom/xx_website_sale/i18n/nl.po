@@ -1,0 +1,87 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* xx_website_sale
+# 	* website_sale
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-14 10:13+0000\n"
+"PO-Revision-Date: 2025-10-14 10:13+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: xx_website_sale
+#: model_terms:ir.ui.view,arch_db:xx_website_sale.product
+msgid ""
+"<i class=\"fa fa-shopping-cart me-2\"/>\n"
+"                Add to selection"
+msgstr ""
+"<i class=\"fa fa-shopping-cart me-2\"/>\n"
+"                Toevoegen aan selectie"
+
+#. module: xx_website_sale
+#: model_terms:ir.ui.view,arch_db:xx_website_sale.res_config_settings_view_form
+msgid "AMS website settings"
+msgstr ""
+
+#. module: xx_website_sale
+#: model:ir.model.fields.selection,name:xx_website_sale.selection__website__xx_show_shopping_cart_header__show_alternative
+msgid "Change default shopping cart icon"
+msgstr "Wijzig standaard winkelmand icoon"
+
+#. module: xx_website_sale
+#: model:ir.model,name:xx_website_sale.model_res_config_settings
+msgid "Config Settings"
+msgstr "Configuratie-instellingen"
+
+#. module: xx_website_sale
+#: model:ir.model,name:xx_website_sale.model_ir_http
+msgid "HTTP Routing"
+msgstr "HTTP routing"
+
+#. module: xx_website_sale
+#: model:ir.model.fields.selection,name:xx_website_sale.selection__website__xx_show_shopping_cart_header__hide
+msgid "Hide shopping cart in header"
+msgstr "Verberg winkelmand in header"
+
+#. module: website_sale
+#. odoo-javascript
+#: code:addons/website_sale/static/src/js/website_sale_utils.js:0
+msgid "Item(s) added to your selection"
+msgstr "Item(s) toegevoegd aan jouw selectie"
+
+#. module: xx_website_sale
+#: model:ir.model.fields,field_description:xx_website_sale.field_res_config_settings__xx_alternative_cart_icon
+#: model:ir.model.fields,field_description:xx_website_sale.field_website__xx_alternative_cart_icon
+#: model_terms:ir.ui.view,arch_db:xx_website_sale.res_config_settings_view_form
+msgid "Shopping cart icon"
+msgstr "Winkelmand icoon"
+
+#. module: xx_website_sale
+#: model:ir.model.fields,field_description:xx_website_sale.field_res_config_settings__xx_show_shopping_cart_header
+#: model:ir.model.fields,field_description:xx_website_sale.field_website__xx_show_shopping_cart_header
+#: model_terms:ir.ui.view,arch_db:xx_website_sale.res_config_settings_view_form
+msgid "Shopping cart in header"
+msgstr "Winkelmand in header"
+
+#. module: xx_website_sale
+#: model:ir.model.fields.selection,name:xx_website_sale.selection__website__xx_show_shopping_cart_header__show_default
+msgid "Show default shopping cart icon"
+msgstr "Toon standaard winkelmand icoon"
+
+#. module: xx_website_sale
+#. odoo-javascript
+#: code:addons/xx_website_sale/static/src/js/notification/add_to_cart_notification.xml:0
+msgid "View selection"
+msgstr "Bekijk selectie"
+
+#. module: xx_website_sale
+#: model:ir.model,name:xx_website_sale.model_website
+msgid "Website"
+msgstr ""

@@ -18,6 +18,7 @@
         "xx_survey",
         "xx_survey_contact_generation",
         "xx_website",
+        "xx_website_sale",
     ],
     "installable": True,
     "dyn_required": True,

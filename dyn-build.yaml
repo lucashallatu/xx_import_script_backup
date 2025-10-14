@@ -26,6 +26,8 @@ build:
     - branch: 18.0
       repo: odoo/odoo.git
       source: dynapps
+      patches:
+        - website_sale_website_sale_utils_js.patch
     - branch: 18.0
       repo: odoo/enterprise.git
       source: dynapps

@@ -1,0 +1,9 @@
+<templates xml:space="preserve">
+    <t t-inherit="website_sale.addToCartNotification" t-inherit-mode="extension">
+        <xpath expr="//a[@href='/shop/cart']" position="replace">
+            <a role="button" class="w-100 btn btn-primary" href="/shop/cart">
+                View selection
+            </a>
+        </xpath>
+    </t>
+</templates>

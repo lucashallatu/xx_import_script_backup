@@ -1,0 +1,55 @@
+<odoo>
+    <template id="header_cart_link" inherit_id="website_sale.header_cart_link">
+        <xpath expr="//sup" position="attributes">
+            <attribute name="t-esc" />
+            <attribute name="t-attf-class" add="p-0" separator=" " />
+        </xpath>
+        <xpath expr="//sup" position="inside">
+            <i
+                class="fa fa-check-circle"
+                aria-hidden="true"
+                style="height: 12px; width: 12px;"
+            />
+        </xpath>
+        <xpath expr="//t[@t-set='show_cart']" position="attributes">
+            <attribute
+                name="t-value"
+                add="website.xx_show_shopping_cart_header != 'hide'"
+                separator=" and "
+            />
+        </xpath>
+        <xpath expr="//i[@t-if='_icon']" position="after">
+            <img
+                t-if="website.xx_show_shopping_cart_header == 'show_alternative' and website.xx_alternative_cart_icon"
+                t-att-src="website.image_url(website, 'xx_alternative_cart_icon')"
+                height="32"
+                width="32"
+                style="padding: 6px;"
+            />
+        </xpath>
+        <xpath expr="//i[@t-if='_icon']" position="attributes">
+            <attribute
+                name="t-if"
+                add="website.xx_show_shopping_cart_header != 'show_alternative'"
+                separator=" and "
+            />
+        </xpath>
+    </template>
+    <template id="product" inherit_id="website_sale.product" priority="99">
+        <xpath
+            expr="//div[@id='add_to_cart_wrap']/a[@id='add_to_cart']"
+            position="replace"
+        >
+            <a
+                data-animation-selector=".o_wsale_product_images"
+                role="button"
+                id="add_to_cart"
+                t-attf-class="btn btn-primary js_check_product a-submit flex-grow-1"
+                href="#"
+            >
+                <i class="fa fa-shopping-cart me-2" />
+                Add to selection
+            </a>
+        </xpath>
+    </template>
+</odoo>

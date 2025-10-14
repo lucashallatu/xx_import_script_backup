@@ -1,0 +1,42 @@
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form" />
+        <field name="priority" eval="99" />
+        <field name="arch" type="xml">
+            <block id="website_info_settings" position="after">
+                <block title="AMS website settings" id="ams_website_settings">
+                    <setting
+                        id="xx_show_shopping_cart_header"
+                        string="Shopping cart in header"
+                    >
+                        <div class="content-group">
+                            <div class="row mt8">
+                                <field
+                                    name="xx_show_shopping_cart_header"
+                                    widget="radio"
+                                />
+                            </div>
+                            <div
+                                class="row mt8"
+                                invisible="xx_show_shopping_cart_header != 'show_alternative'"
+                            >
+                                <label
+                                    class="col-lg-3"
+                                    string="Shopping cart icon"
+                                    for="xx_alternative_cart_icon"
+                                />
+                                <field
+                                    name="xx_alternative_cart_icon"
+                                    required="xx_show_shopping_cart_header == 'show_alternative'"
+                                    widget="image"
+                                    class="float-start oe_avatar bg-view"
+                                />
+                            </div>
+                        </div>
+                    </setting>
+                </block>
+            </block>
+        </field>
+    </record>
+</odoo>
