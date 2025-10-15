@@ -31,6 +31,15 @@
                     string="Student"
                 />
             </xpath>
+            <xpath expr="//group[label[@for='project_id']]" position="after">
+                <group invisible="not context.get('is_admission', False)">
+                    <field
+                        name="xx_admission_tag_ids"
+                        widget="many2many_tags"
+                        options="{'color_field': 'color'}"
+                    />
+                </group>
+            </xpath>
         </field>
     </record>
     <record id="quick_create_task_form" model="ir.ui.view">
@@ -49,6 +58,52 @@
                     string="Student"
                 />
             </xpath>
+        </field>
+    </record>
+    <record model="ir.ui.view" id="view_task_kanban">
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="project.view_task_kanban" />
+        <field name="priority" eval="99" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='tag_ids']" position="attributes">
+                <attribute
+                    name="invisible"
+                >context.get('is_admission', False)</attribute>
+            </xpath>
+            <xpath expr="//field[@name='tag_ids']" position="after">
+                <field
+                    invisible="not context.get('is_admission', False)"
+                    name="xx_admission_tag_ids"
+                    widget="many2many_tags"
+                    options="{'color_field': 'color'}"
+                />
+            </xpath>
+        </field>
+    </record>
+
+    <record
+        id="act_project_project_2_project_task_all_admission"
+        model="ir.actions.act_window"
+    >
+        <field name="name">Tasks</field>
+        <field name="path">admission_tasks</field>
+        <field name="res_model">project.task</field>
+        <field name="view_mode">kanban,list,form,calendar,pivot,graph,activity</field>
+        <field
+            name="domain"
+        >[('project_id', '=', active_id), ('display_in_project', '=', True)]</field>
+        <field name="context">{
+                'active_model': 'project.project',
+                'default_project_id': active_id,
+                'show_project_update': True,
+                'search_default_open_tasks': 1,
+                'is_admission': True,
+            }</field>
+        <field name="search_view_id" ref="project.view_task_search_form" />
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                    No tasks found. Let's create one!
+                </p>
         </field>
     </record>
 </odoo>

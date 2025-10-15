@@ -8,6 +8,9 @@ class ProjectTask(models.Model):
     xx_survey_user_input_ids = fields.One2many(
         comodel_name="survey.user_input", inverse_name="xx_project_task_id"
     )
+    xx_admission_tag_ids = fields.Many2many(
+        comodel_name="xx.admission.tag", string="Admission Tags"
+    )
 
     name = fields.Char(compute="_compute_name", store=True)
 

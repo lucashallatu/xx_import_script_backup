@@ -39,3 +39,10 @@ class CommonAdmissionTestMixin:
                 "project_id": self.admission_project.id,
             }
         )
+
+        self.admission_tag = self.env["xx.admission.tag"].create(
+            {
+                "name": "Admission Tag",
+                "sequence": 1,
+            }
+        )

@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <odoo>
     <menuitem
+        name="Admission Tags"
+        id="menu_admission_tags"
+        action="open_view_admission_tag"
+        sequence="12"
+        parent="project.menu_project_config"
+    />
+    <menuitem
         name="Admissions"
         id="menu_main_admission"
         groups="project.group_project_manager,project.group_project_user"
@@ -20,5 +27,17 @@
             groups="project.group_project_stages"
             sequence="1"
         />
+        <menuitem
+            name="Configuration"
+            id="menu_menu_class_project_config"
+            sequence="30"
+        >
+            <menuitem
+                name="Admission Tags"
+                id="menu_admission_tags_admission"
+                action="open_view_admission_tag"
+                sequence="1"
+            />
+        </menuitem>
     </menuitem>
 </odoo>

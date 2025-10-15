@@ -1,0 +1,38 @@
+<odoo>
+    <record id="open_view_admission_tag" model="ir.actions.act_window">
+        <field name="name">Admission Tag</field>
+        <field name="res_model">xx.admission.tag</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_id" eval="False" />
+    </record>
+
+    <record id="admission_tag_form_view" model="ir.ui.view">
+        <field name="name">xx.admission.tag.form</field>
+        <field name="model">xx.admission.tag</field>
+        <field name="arch" type="xml">
+            <form string="Admission Tags">
+                <sheet>
+                    <div>
+                        <group class="col-md-4 col-lg-6 pe-3">
+                            <field name="name" />
+                            <field name="sequence" />
+                            <field name="color" widget="color_picker" />
+                        </group>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="admission_tag_list_view" model="ir.ui.view">
+        <field name="name">xx.admission.tag.list</field>
+        <field name="model">xx.admission.tag</field>
+        <field name="arch" type="xml">
+            <list string="Admission Tags">
+                <field name="sequence" widget="handle" />
+                <field name="name" />
+                <field name="color" widget="color_picker" />
+            </list>
+        </field>
+    </record>
+</odoo>
