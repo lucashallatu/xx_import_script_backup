@@ -18,6 +18,13 @@
         "views/project_task_views.xml",
         "views/survey_survey_views.xml",
         "views/survey_user_views.xml",
+        "views/survey_question_views.xml",
     ],
+    "demo": ["demo/survey_admission_tags_demo.xml"],
+    "assets": {
+        "web.assets_tests": [
+            "/xx_admission/static/tests/*",
+        ],
+    },
     "installable": True,
 }

@@ -1,0 +1,19 @@
+<odoo>
+    <record model="ir.ui.view" id="survey_question_form">
+        <field name="model">survey.question</field>
+        <field name="inherit_id" ref="survey.survey_question_form" />
+        <field name="priority" eval="99" />
+        <field name="arch" type="xml">
+            <xpath
+                expr="//field[@name='suggested_answer_ids']//field[@name='value']"
+                position="after"
+            >
+                <field
+                    name="xx_admission_tag_ids"
+                    widget="many2many_tags"
+                    column_invisible="parent.question_type not in ['simple_choice', 'multiple_choice']"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>
