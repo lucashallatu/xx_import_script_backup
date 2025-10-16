@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_xx_edition,access_xx_edition,xx_class_project.model_xx_edition,base.group_user,1,1,1,1
+access_xx_edition_portal,access_xx_edition_portal,xx_class_project.model_xx_edition,base.group_portal,1,0,0,0
+access_xx_edition_public,access_xx_edition_public,xx_class_project.model_xx_edition,base.group_public,1,0,0,0
+access_xx_program,access_xx_program,xx_class_project.model_xx_program,base.group_user,1,1,1,1
+access_xx_program_portal,access_xx_program_portal,xx_class_project.model_xx_program,base.group_portal,1,0,0,0
+access_xx_program_public,access_xx_program_public,xx_class_project.model_xx_program,base.group_public,1,0,0,0
+access_xx_program_class_line,access_xx_program_class_line,xx_class_project.model_xx_program_class_line,base.group_user,1,1,1,1
+access_xx_program_class_line_portal,access_xx_program_class_line_portal,xx_class_project.model_xx_program_class_line,base.group_portal,1,0,0,0
+access_xx_program_class_line_public,access_xx_program_class_line_public,xx_class_project.model_xx_program_class_line,base.group_public,1,0,0,0

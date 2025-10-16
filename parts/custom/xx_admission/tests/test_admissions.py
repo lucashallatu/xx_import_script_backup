@@ -23,6 +23,10 @@ class AdmissionsTestCase(CommonAdmissionTestMixin, TransactionCase):
         self.assertEqual(self.project_task_1.name, self.partner_portal.name)
         self.assertEqual(self.project_task_1.display_name, self.partner_portal.name)
 
+        self.project_task_1.write({"partner_id": self.partner_demo.id})
+        self.assertEqual(self.project_task_1.partner_id, self.partner_demo)
+        self.assertEqual(self.project_task_1.name, self.partner_demo.name)
+
     def test_003_admission_survey(self):
         """Test that the survey is correctly linked to the task."""
         self.assertTrue("admission" in self.survey.allowed_survey_types)
@@ -30,3 +34,13 @@ class AdmissionsTestCase(CommonAdmissionTestMixin, TransactionCase):
         self.assertEqual(
             self.project_task_1.xx_survey_user_input_ids.partner_id, self.partner_portal
         )
+
+    def test_004_action_view_tasks_admission(self):
+        action = self.admission_project.action_view_tasks()
+        self.assertEqual(
+            action["xml_id"], "xx_admission.act_project_project_2_project_task_all_admission"
+        )
+
+        self.admission_project.xx_is_admission = False
+        action = self.admission_project.action_view_tasks()
+        self.assertEqual(action["xml_id"], "project.act_project_project_2_project_task_all")

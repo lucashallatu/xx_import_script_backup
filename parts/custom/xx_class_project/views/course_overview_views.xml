@@ -1,0 +1,27 @@
+<odoo>
+    <record id="course_overview_list_view" model="ir.ui.view">
+        <field name="name">course.overview.list</field>
+        <field name="model">sale.order.line</field>
+        <field name="arch" type="xml">
+            <list string="Course Overview">
+                <field name="order_id" widget="many2one" />
+                <field name="order_partner_id" widget="many2one" />
+                <field name="xx_project_id" widget="many2one" />
+                <field name="xx_course_id" widget="many2one" />
+            </list>
+        </field>
+    </record>
+    <record id="course_overview_search_view" model="ir.ui.view">
+        <field name="name">course.overview.search</field>
+        <field name="model">sale.order.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <filter
+                    name="my_courses"
+                    string="My Courses"
+                    domain="[('xx_course_id.xx_teacher_ids.user_id', 'in', [uid])]"
+                />
+            </search>
+        </field>
+    </record>
+</odoo>

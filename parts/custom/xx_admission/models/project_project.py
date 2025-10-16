@@ -1,3 +1,5 @@
+import ast
+
 from odoo import api, fields, models
 
 
@@ -32,3 +34,23 @@ class Project(models.Model):
             )
             res.type_ids = task_types
         return res
+
+    def action_view_tasks(self):
+        if self.xx_is_admission:
+            action = (
+                self.env["ir.actions.act_window"]
+                .with_context(active_id=self.id)
+                ._for_xml_id("xx_admission.act_project_project_2_project_task_all_admission")
+            )
+            action["display_name"] = self.name
+            context = action["context"].replace("active_id", str(self.id))
+            context = ast.literal_eval(context)
+            context.update(
+                {
+                    "create": self.active,
+                    "active_test": self.active,
+                }
+            )
+            action["context"] = context
+            return action
+        return super().action_view_tasks()

@@ -1,0 +1,167 @@
+<odoo>
+    <record id="open_view_class_project_all" model="ir.actions.act_window">
+        <field name="name">Class Groups</field>
+        <field name="path">class_project</field>
+        <field name="res_model">project.project</field>
+        <field name="domain">[('xx_is_class_project', '=', True)]</field>
+        <field
+            name="context"
+        >{'default_xx_is_class_project': True, 'xx_class_project_mode': True}</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="view_id" ref="project.view_project_kanban" />
+        <field name="search_view_id" ref="project.view_project_project_filter" />
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No class groups found. Let's create one!
+            </p>
+        </field>
+    </record>
+
+    <record id="open_view_class_project_all_group_stage" model="ir.actions.act_window">
+        <field name="name">Class Groups</field>
+        <field name="res_model">project.project</field>
+        <field
+            name="context"
+        >{'default_xx_is_class_project': True, 'xx_class_project_mode': True}</field>
+        <field name="domain">[('xx_is_class_project', '=', True)]</field>
+        <field name="view_mode">kanban,list,form,calendar,activity</field>
+        <field name="view_id" ref="project.view_project_kanban" />
+        <field name="search_view_id" ref="project.view_project_project_filter" />
+        <field name="target">main</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No class groups found. Let's create one!
+            </p>
+        </field>
+    </record>
+
+    <record id="edit_project" model="ir.ui.view">
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="project.edit_project" />
+        <field name="priority" eval="99" />
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button
+                    name="action_sync_with_sales"
+                    string="Sync with Sales"
+                    type="object"
+                    groups="project.group_project_manager"
+                    invisible="not xx_is_class_project"
+                />
+            </xpath>
+            <xpath expr="//group[group[field[@name='label_tasks']]]" position="inside">
+                <group invisible="not xx_is_class_project">
+                    <field name="xx_pomc_product_id" />
+                    <field name="xx_program_type" />
+                    <field
+                        name="xx_program_id"
+                        domain="[('program_type', '=', xx_program_type)]"
+                        readonly="not xx_program_type"
+                    />
+                    <field
+                        name="xx_edition_id"
+                        domain="[('program_type', '=', xx_program_type)]"
+                        readonly="not xx_program_type"
+                    />
+                    <field
+                        name="xx_parent_ids"
+                        invisible="xx_child_ids"
+                        widget="many2many_tags"
+                        readonly="1"
+                    />
+                    <field name="xx_ects" invisible="xx_parent_ids" />
+                    <field name="xx_ects_course" invisible="not xx_parent_ids" />
+                    <field name="xx_mandatory_course" invisible="not xx_parent_ids" />
+                    <field
+                        name="xx_teacher_ids"
+                        widget="many2many_tags"
+                        invisible="not xx_parent_ids"
+                    />
+                    <field name="xx_teaching_format" invisible="not xx_parent_ids" />
+                </group>
+            </xpath>
+            <xpath expr="//notebook//page[@name='analytic']" position="after">
+                <page
+                    name="classes"
+                    string="Classes"
+                    invisible="not xx_is_class_project"
+                >
+                    <field name="xx_program_class_line_ids">
+                        <list editable="bottom" string="Classes">
+                            <control>
+                                <create name="add_class_control" string="Add a class" />
+                                <create
+                                    name="add_section_control"
+                                    string="Add a section"
+                                    context="{'default_display_type': 'line_section'}"
+                                />
+                            </control>
+                            <field name="display_type" column_invisible="1" />
+                            <field name="sequence" widget="handle" />
+                            <field name="name" />
+                            <field
+                                name="class_project_id"
+                                invisible="display_type"
+                                options="{'no_open': True, 'no_create': True}"
+                            />
+                        </list>
+                    </field>
+                </page>
+                <page
+                    name="students"
+                    string="Students"
+                    invisible="not xx_is_class_project or not xx_student_sale_order_ids"
+                >
+                    <field name="xx_student_sale_order_ids">
+                        <list create="0" edit="0" delete="0" string="Students">
+                            <field name="name" />
+                            <field name="partner_id" string="Student" />
+                            <field
+                                name="xx_order_type"
+                                widget="badge"
+                                decoration-primary="xx_order_type == 'open'"
+                                decoration-success="xx_order_type == 'degree'"
+                                decoration-danger="xx_order_type == 'closed'"
+                                decoration-warning="xx_order_type == 'pick_choose'"
+                                decoration-info="xx_order_type == 'fully_customized'"
+                            />
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button
+                    name="action_view_pomc_product"
+                    type="object"
+                    class="oe_stat_button"
+                    icon="fa-shopping-cart"
+                    invisible="not xx_is_class_project or not xx_pomc_product_id"
+                >
+                    <field
+                        name="xx_pomc_product_id"
+                        widget="statinfo"
+                        string="Product"
+                    />
+                </button>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_project" model="ir.ui.view">
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="project.view_project" />
+        <field name="priority" eval="99" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='display_name']" position="after">
+                <field
+                    name="xx_program_type"
+                    widget="badge"
+                    decoration-primary="xx_program_type == 'ftm'"
+                    decoration-success="xx_program_type == 'exm'"
+                    decoration-danger="xx_program_type == 'emba'"
+                    decoration-warning="xx_program_type == 'ephd'"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>

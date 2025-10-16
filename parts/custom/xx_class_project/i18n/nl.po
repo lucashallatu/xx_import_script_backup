@@ -1,0 +1,433 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* xx_class_project
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-13 18:45+0000\n"
+"PO-Revision-Date: 2025-10-13 18:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: xx_class_project
+#. odoo-python
+#: code:addons/xx_class_project/models/project_project.py:0
+msgid ""
+"A product can only be linked to one class group. Please select a different "
+"product."
+msgstr ""
+"Er kan maar één vakgroep aan een product worden gekoppeld. Kies een ander "
+"product."
+
+#. module: xx_class_project
+#: model_terms:ir.ui.view,arch_db:xx_class_project.edit_project
+msgid "Add a class"
+msgstr "Vak toevoegen"
+
+#. module: xx_class_project
+#: model_terms:ir.ui.view,arch_db:xx_class_project.edit_project
+msgid "Add a section"
+msgstr "Sectie toevoegen"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__child_ids
+msgid "Child Editions"
+msgstr "Onderliggende edities"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_child_ids
+msgid "Child Projects"
+msgstr "Onderliggende projecten"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__class_project_id
+msgid "Class"
+msgstr "Vak"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_product_product__xx_class_project_id
+#: model:ir.model.fields,field_description:xx_class_project.field_product_template__xx_class_project_id
+msgid "Class Group"
+msgstr "Vakgroep"
+
+#. module: xx_class_project
+#: model:ir.actions.act_window,name:xx_class_project.open_view_class_project_all
+#: model:ir.actions.act_window,name:xx_class_project.open_view_class_project_all_group_stage
+#: model:ir.ui.menu,name:xx_class_project.menu_class_projects
+#: model:ir.ui.menu,name:xx_class_project.menu_main_class_project
+#: model:ir.ui.menu,name:xx_class_project.menu_menu_class_projects_group_stage
+msgid "Class Groups"
+msgstr "Vakgroepen"
+
+#. module: xx_class_project
+#: model_terms:ir.ui.view,arch_db:xx_class_project.edit_project
+msgid "Classes"
+msgstr "Vakken"
+
+#. module: xx_class_project
+#: model:ir.ui.menu,name:xx_class_project.menu_menu_class_project_config
+msgid "Configuration"
+msgstr "Configuratie"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_sale_order_line__xx_course_id
+msgid "Course"
+msgstr "Cursus"
+
+#. module: xx_class_project
+#: model:ir.actions.server,name:xx_class_project.server_action_view_courses
+#: model:ir.ui.menu,name:xx_class_project.menu_view_courses
+#: model_terms:ir.ui.view,arch_db:xx_class_project.course_overview_list_view
+msgid "Course Overview"
+msgstr "Cursusoverzicht"
+
+#. module: xx_class_project
+#. odoo-python
+#: code:addons/xx_class_project/models/project_project.py:0
+msgid "Course overview"
+msgstr "Cursusoverzicht"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__create_uid
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program__create_uid
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__create_uid
+msgid "Created by"
+msgstr "Aangemaakt door"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__create_date
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program__create_date
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__create_date
+msgid "Created on"
+msgstr "Aangemaakt op"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__name
+msgid "Description"
+msgstr "Omschrijving"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__display_name
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program__display_name
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__display_name
+msgid "Display Name"
+msgstr "Weergavenaam"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__display_type
+msgid "Display Type"
+msgstr "Soort weergave"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_ects
+msgid "ECTS"
+msgstr "Studiepunten"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_ects_course
+msgid "ECTS Course"
+msgstr "Studiepunten vak"
+
+#. module: xx_class_project
+#: model:ir.model.fields.selection,name:xx_class_project.selection__project_project__xx_program_type__emba
+#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_edition__program_type__emba
+#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_program__program_type__emba
+msgid "EMBA"
+msgstr ""
+
+#. module: xx_class_project
+#: model:ir.model.fields.selection,name:xx_class_project.selection__project_project__xx_program_type__exm
+#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_edition__program_type__exm
+#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_program__program_type__exm
+msgid "EXM"
+msgstr ""
+
+#. module: xx_class_project
+#: model:ir.model,name:xx_class_project.model_xx_edition
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_edition_id
+msgid "Edition"
+msgstr "Editie"
+
+#. module: xx_class_project
+#: model:ir.actions.act_window,name:xx_class_project.open_view_edition
+#: model:ir.ui.menu,name:xx_class_project.menu_editions
+#: model:ir.ui.menu,name:xx_class_project.menu_editions_class_project
+#: model_terms:ir.ui.view,arch_db:xx_class_project.edition_form_view
+#: model_terms:ir.ui.view,arch_db:xx_class_project.edition_list_view
+msgid "Editions"
+msgstr "Edities"
+
+#. module: xx_class_project
+#. odoo-python
+#: code:addons/xx_class_project/models/project_project.py:0
+msgid "Error! You cannot create an class group with more than 2 levels."
+msgstr "Error! U kunt geen vakgroep aanmaken met meer dan 2 niveaus."
+
+#. module: xx_class_project
+#. odoo-python
+#: code:addons/xx_class_project/models/edition.py:0
+msgid "Error! You cannot create an edition with more than 2 levels."
+msgstr "Error! U kunt geen editie aanmaken met meer dan 2 niveaus."
+
+#. module: xx_class_project
+#. odoo-python
+#: code:addons/xx_class_project/models/project_project.py:0
+msgid "Error! You cannot create recursive class groups."
+msgstr "Error! U kunt geen recursieve vakgroepen aanmaken."
+
+#. module: xx_class_project
+#. odoo-python
+#: code:addons/xx_class_project/models/edition.py:0
+msgid "Error! You cannot create recursive editions."
+msgstr "Error! U kunt geen recursieve edities aanmaken."
+
+#. module: xx_class_project
+#: model:ir.model.fields.selection,name:xx_class_project.selection__project_project__xx_program_type__ftm
+#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_edition__program_type__ftm
+#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_program__program_type__ftm
+msgid "FTM"
+msgstr ""
+
+#. module: xx_class_project
+#: model:ir.model.fields.selection,name:xx_class_project.selection__project_project__xx_teaching_format__hybrid
+msgid "Hybrid"
+msgstr "Hybride"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__id
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program__id
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__id
+msgid "ID"
+msgstr ""
+
+#. module: xx_class_project
+#: model:ir.model.fields,help:xx_class_project.field_project_project__xx_teaching_format
+msgid "In which teaching format this course unit is given."
+msgstr "In welk formaat de les wordt georganiseerd."
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_is_class_project
+msgid "Is Class Group"
+msgstr "Is vakgroep"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__write_uid
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program__write_uid
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__write_uid
+msgid "Last Updated by"
+msgstr "Laatst bijgewerkt door"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__write_date
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program__write_date
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__write_date
+msgid "Last Updated on"
+msgstr "Laatst bijgewerkt op"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_pomc_product_id
+msgid "Linked Product"
+msgstr "Gelinkt product"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_mandatory_course
+msgid "Mandatory Course"
+msgstr "Verplick vak"
+
+#. module: xx_class_project
+#: model_terms:ir.ui.view,arch_db:xx_class_project.course_overview_search_view
+msgid "My Courses"
+msgstr "Mijn cursussen"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__name
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program__name
+msgid "Name"
+msgstr "Naam"
+
+#. module: xx_class_project
+#. odoo-python
+#: code:addons/xx_class_project/models/edition.py:0
+msgid "New"
+msgstr "Nieuw"
+
+#. module: xx_class_project
+#: model_terms:ir.actions.act_window,help:xx_class_project.open_view_class_project_all
+#: model_terms:ir.actions.act_window,help:xx_class_project.open_view_class_project_all_group_stage
+msgid "No class groups found. Let's create one!"
+msgstr "Geen klassengroepen gevonden. Laten we er een aanmaken!"
+
+#. module: xx_class_project
+#: model:ir.model.fields.selection,name:xx_class_project.selection__project_project__xx_teaching_format__off_campus
+msgid "Off-campus"
+msgstr "Buiten de campus"
+
+#. module: xx_class_project
+#: model:ir.model.fields.selection,name:xx_class_project.selection__project_project__xx_teaching_format__onsite
+msgid "On-site"
+msgstr "Op locatie"
+
+#. module: xx_class_project
+#: model:ir.model.fields.selection,name:xx_class_project.selection__project_project__xx_teaching_format__online
+msgid "Online"
+msgstr ""
+
+#. module: xx_class_project
+#: model:ir.model.fields.selection,name:xx_class_project.selection__project_project__xx_program_type__other
+#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_edition__program_type__other
+#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_program__program_type__other
+msgid "Other"
+msgstr "Andere"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__parent_id
+msgid "Parent Edition"
+msgstr "Bovenliggende editie"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__parent_path
+msgid "Parent Path"
+msgstr "Bovenliggend pad"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_parent_ids
+msgid "Parent Projects"
+msgstr "Bovenliggende projecten"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__parents_and_self
+msgid "Parents And Self"
+msgstr "Bovenliggende en zichzelf"
+
+#. module: xx_class_project
+#: model:ir.model,name:xx_class_project.model_product_template
+#: model_terms:ir.ui.view,arch_db:xx_class_project.edit_project
+msgid "Product"
+msgstr ""
+
+#. module: xx_class_project
+#: model:ir.model,name:xx_class_project.model_product_product
+msgid "Product Variant"
+msgstr "Productvariant"
+
+#. module: xx_class_project
+#: model:ir.model,name:xx_class_project.model_xx_program
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_program_id
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__program_project_id
+msgid "Program"
+msgstr ""
+
+#. module: xx_class_project
+#: model:ir.model,name:xx_class_project.model_xx_program_class_line
+msgid "Program Class Line"
+msgstr ""
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_program_class_line_ids
+msgid "Program Class Lines"
+msgstr ""
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_program_type
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__program_type
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program__program_type
+msgid "Program Type"
+msgstr "Program type"
+
+#. module: xx_class_project
+#: model:ir.actions.act_window,name:xx_class_project.open_view_program
+#: model:ir.ui.menu,name:xx_class_project.menu_programs
+#: model:ir.ui.menu,name:xx_class_project.menu_programs_class_project
+#: model_terms:ir.ui.view,arch_db:xx_class_project.program_form_view
+#: model_terms:ir.ui.view,arch_db:xx_class_project.program_list_view
+msgid "Programs"
+msgstr "Program's"
+
+#. module: xx_class_project
+#: model:ir.model,name:xx_class_project.model_project_project
+#: model:ir.model.fields,field_description:xx_class_project.field_sale_order_line__xx_project_id
+msgid "Project"
+msgstr ""
+
+#. module: xx_class_project
+#: model:ir.model.fields,help:xx_class_project.field_project_project__xx_pomc_product_id
+msgid "Relation to the product of this course unit."
+msgstr "Relatie naar het product van dit vak."
+
+#. module: xx_class_project
+#: model:ir.model,name:xx_class_project.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Verkooporderregel"
+
+#. module: xx_class_project
+#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_program_class_line__display_type__line_section
+msgid "Section"
+msgstr "Sectie"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_edition__sequence
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__sequence
+msgid "Sequence"
+msgstr "Volgorde"
+
+#. module: xx_class_project
+#: model_terms:ir.ui.view,arch_db:xx_class_project.edit_project
+msgid "Student"
+msgstr ""
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_student_sale_order_ids
+#: model_terms:ir.ui.view,arch_db:xx_class_project.edit_project
+msgid "Students"
+msgstr "Studenten"
+
+#. module: xx_class_project
+#: model:ir.actions.server,name:xx_class_project.server_action_sync_with_sales
+#: model_terms:ir.ui.view,arch_db:xx_class_project.edit_project
+msgid "Sync with Sales"
+msgstr "Sync met verkoop"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_teacher_ids
+msgid "Teachers"
+msgstr "Docenten"
+
+#. module: xx_class_project
+#: model:ir.model.fields,help:xx_class_project.field_project_project__xx_teacher_ids
+msgid "Teachers of this course unit."
+msgstr "Docenten die dit vak geven."
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_teaching_format
+msgid "Teaching Format"
+msgstr "Format"
+
+#. module: xx_class_project
+#: model:ir.model.fields,help:xx_class_project.field_project_project__xx_ects_course
+msgid "The ECTS of a course unit."
+msgstr "Hoeveelheid studiepunten van een vak."
+
+#. module: xx_class_project
+#: model:ir.model.fields,help:xx_class_project.field_project_project__xx_ects
+msgid "Total ECTS of the entire study."
+msgstr "Hoeveelheid studiepunten van de opleiding."
+
+#. module: xx_class_project
+#: model:ir.model.fields,help:xx_class_project.field_project_project__xx_program_type
+#: model:ir.model.fields,help:xx_class_project.field_xx_edition__program_type
+#: model:ir.model.fields,help:xx_class_project.field_xx_program__program_type
+msgid "Type of study program."
+msgstr "Type studieprogramma."
+
+#. module: xx_class_project
+#: model:ir.model.fields.selection,name:xx_class_project.selection__project_project__xx_program_type__ephd
+#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_edition__program_type__ephd
+#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_program__program_type__ephd
+msgid "ePHD"
+msgstr ""

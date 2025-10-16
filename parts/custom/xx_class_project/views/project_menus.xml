@@ -1,0 +1,62 @@
+<odoo>
+    <menuitem
+        name="Editions"
+        id="menu_editions"
+        action="open_view_edition"
+        sequence="1"
+        parent="project.menu_project_config"
+    />
+    <menuitem
+        name="Programs"
+        id="menu_programs"
+        action="open_view_program"
+        sequence="2"
+        parent="project.menu_project_config"
+    />
+
+    <menuitem
+        name="Class Groups"
+        id="menu_main_class_project"
+        groups="project.group_project_manager,project.group_project_user"
+        web_icon="xx_class_project,static/description/class_project.svg"
+        sequence="90"
+    >
+        <menuitem
+            name="Class Groups"
+            id="menu_class_projects"
+            action="open_view_class_project_all"
+            sequence="10"
+        />
+        <menuitem
+            name="Class Groups"
+            id="menu_menu_class_projects_group_stage"
+            action="open_view_class_project_all_group_stage"
+            groups="project.group_project_stages"
+            sequence="10"
+        />
+        <menuitem
+            name="Course Overview"
+            id="menu_view_courses"
+            action="server_action_view_courses"
+            sequence="20"
+        />
+        <menuitem
+            name="Configuration"
+            id="menu_menu_class_project_config"
+            sequence="30"
+        >
+            <menuitem
+                name="Editions"
+                id="menu_editions_class_project"
+                action="open_view_edition"
+                sequence="1"
+            />
+            <menuitem
+                name="Programs"
+                id="menu_programs_class_project"
+                action="open_view_program"
+                sequence="2"
+            />
+        </menuitem>
+    </menuitem>
+</odoo>

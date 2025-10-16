@@ -8,6 +8,7 @@
     "depends": [
         "xx_admission",
         "xx_base",
+        "xx_class_project",
         "xx_contacts",
         "xx_documents",
         "xx_hr",

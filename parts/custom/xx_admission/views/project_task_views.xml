@@ -2,10 +2,14 @@
     <record id="view_task_form2" model="ir.ui.view">
         <field name="model">project.task</field>
         <field name="inherit_id" ref="project.view_task_form2" />
-        <field name="priority" eval="99" />
+        <field name="priority" eval="101" />
         <field name="arch" type="xml">
             <xpath expr="//notebook" position="inside">
-                <page name="surveys" string="Surveys">
+                <page
+                    name="surveys"
+                    string="Surveys"
+                    invisible="not context.get('is_admission', False) or not xx_survey_user_input_ids"
+                >
                     <field name="xx_survey_user_input_ids">
                         <list create="0" edit="0">
                             <field name="partner_id" />
@@ -19,15 +23,15 @@
             <xpath expr="//field[@name='partner_id']" position="attributes">
                 <attribute
                     name="invisible"
-                    add="not project_id.xx_is_admission"
+                    add="context.get('is_admission', False)"
                     separator=" and "
                 />
             </xpath>
             <xpath expr="//field[@name='partner_id']" position="after">
                 <field
                     name="partner_id"
-                    required="project_id.xx_is_admission"
-                    invisible="not project_id.xx_is_admission"
+                    required="context.get('is_admission', False)"
+                    invisible="not context.get('is_admission', False)"
                     string="Student"
                 />
             </xpath>
@@ -48,13 +52,15 @@
         <field name="priority" eval="99" />
         <field name="arch" type="xml">
             <xpath expr="//field[@name='display_name']" position="attributes">
-                <attribute name="invisible">project_id.xx_is_admission</attribute>
+                <attribute
+                    name="invisible"
+                >context.get('is_admission', False)</attribute>
             </xpath>
             <xpath expr="//field[@name='display_name']" position="after">
                 <field
                     name="partner_id"
-                    required="project_id.xx_is_admission"
-                    invisible="not project_id.xx_is_admission"
+                    required="context.get('is_admission', False)"
+                    invisible="not context.get('is_admission', False)"
                     string="Student"
                 />
             </xpath>
@@ -103,6 +109,11 @@
         <field name="help" type="html">
             <p class="o_view_nocontent_smiling_face">
                     No tasks found. Let's create one!
+                </p>
+            <p>
+                    Keep track of the progress of your tasks from creation to completion.<br
+            />
+                    Collaborate efficiently by chatting in real-time or via email.
                 </p>
         </field>
     </record>

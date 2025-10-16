@@ -1,0 +1,43 @@
+<odoo>
+    <record id="open_view_edition" model="ir.actions.act_window">
+        <field name="name">Editions</field>
+        <field name="res_model">xx.edition</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_id" eval="False" />
+    </record>
+
+    <record id="edition_form_view" model="ir.ui.view">
+        <field name="name">xx.edition.form</field>
+        <field name="model">xx.edition</field>
+        <field name="arch" type="xml">
+            <form string="Editions">
+                <sheet>
+                    <div>
+                        <group class="col-md-4 col-lg-6 pe-3">
+                            <field name="name" />
+                            <field name="parent_id" />
+                            <field name="sequence" groups="base.group_no_one" />
+                            <field
+                                name="program_type"
+                                readonly="parent_id"
+                                force_save="1"
+                            />
+                        </group>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="edition_list_view" model="ir.ui.view">
+        <field name="name">xx.edition.list</field>
+        <field name="model">xx.edition</field>
+        <field name="arch" type="xml">
+            <list string="Editions">
+                <field name="sequence" widget="handle" />
+                <field name="display_name" />
+                <field name="program_type" />
+            </list>
+        </field>
+    </record>
+</odoo>

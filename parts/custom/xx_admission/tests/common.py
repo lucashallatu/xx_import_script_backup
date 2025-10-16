@@ -3,6 +3,7 @@ class CommonAdmissionTestMixin:
     def _setup_admissions(self):
         # Common setup logic
         self.partner_portal = self.env.ref("base.partner_demo_portal")
+        self.partner_demo = self.env.ref("base.partner_demo")
 
         # create a project with_context so the right task_types are linked to the project
         self.admission_project = (

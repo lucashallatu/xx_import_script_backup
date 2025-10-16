@@ -12,7 +12,7 @@ class ProjectTask(models.Model):
         comodel_name="xx.admission.tag", string="Admission Tags"
     )
 
-    name = fields.Char(compute="_compute_name", store=True)
+    name = fields.Char(compute="_compute_name", store=True, readonly=False)
 
     @api.model_create_multi
     def create(self, vals_list):
