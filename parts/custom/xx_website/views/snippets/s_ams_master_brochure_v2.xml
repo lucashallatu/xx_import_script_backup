@@ -1,0 +1,430 @@
+<odoo>
+    <template id="s_ams_master_brochure_v2" name="AMS FTP brochure">
+        <section
+            class="s_ams_master_brochure_mgscm pt96 pb96 o_cc o_cc6"
+            data-name="AMS Master in Global Supply Chain Management Brochure"
+            data-snippet="s_ams_master_brochure_mgscm"
+            style="background-color: #efe6db; padding: 30px; margin-left: 6.25%; margin-right: 6.25%;"
+        >
+            <div class="container-fluid">
+                <!-- Heading full width -->
+                <h1
+                    class="mb-4"
+                    style="font-family: 'Suisse Works'"
+                > Download the brochure <br />
+                    Master in Global Supply Chain Management </h1>
+                <div class="row gx-4 gy-4">
+                    <!-- Left Column: Text and Image -->
+                    <div class="col-lg-6">
+                        <h2
+                            style="font-size: 28px; font-family: 'Suisse Works'"
+                        >Discover the
+                            highlights of this
+                            program!</h2>
+                        <div class="mb-3">
+                            <img
+                                src="/xx_website/static/src/img/master_cover.jpg"
+                                alt="Cover"
+                                width="200"
+                                height="283"
+                                loading="lazy"
+                                style="margin: 0 40px 10px 0; float: left; width: 200px; height: auto; max-width: 100%;"
+                            />
+                            <ul
+                                style="font-family: helvetica; font-size: 16px; list-style-type: disc; padding-left: 1rem;"
+                            >
+                                <li
+                                >A curriculum that covers everything you need to know about
+                                    international supply
+                                    chain dynamics</li>
+                                <li
+                                >Classes that focus on more than just theory, by also using
+                                    practice-based
+                                    exercises</li>
+                                <li
+                                >Behind-the-scenes looks at various companies and important
+                                    global players in the
+                                    industry, as well as a trip to Marseille, France</li>
+                                <li>A school in the heart of Antwerp, Belgium</li>
+                                <li
+                                >A focus on your personal development as a future leader</li>
+                                <li
+                                >Career guidance to prepare you for the job market</li>
+                            </ul>
+                            <div style="clear: both;" />
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Odoo Website Form Styled with Selection Field and Hidden
+                    Fields -->
+                    <div
+                        class="col-lg-6 s_website_form pt16 pb16 o_colored_level"
+                        data-vcss="001"
+                        data-snippet="s_website_form"
+                        data-name="Form"
+                    >
+                        <form
+                            action="/website/form/"
+                            method="post"
+                            enctype="multipart/form-data"
+                            class="o_mark_required custom-brochure-form"
+                            data-mark="*"
+                            data-pre-fill="true"
+                            data-model_name="crm.lead"
+                            data-success-mode="redirect"
+                            data-success-page="/contactus-thank-you"
+                            novalidate=""
+                        >
+                            <div class="s_website_form_rows row s_col_no_bgcolor">
+                                <!-- First Name -->
+                                <div
+                                    data-name="Field"
+                                    class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required"
+                                    data-type="char"
+                                    data-translated-name="Field"
+                                >
+                                    <label
+                                        class="s_website_form_label"
+                                        style="width: 1000px !important;"
+                                        for="input_firstname"
+                                    >
+                                        <span
+                                            class="s_website_form_label_content"
+                                        >First Name</span>
+                                        <span class="s_website_form_mark"> *</span>
+                                    </label>
+                                    <input
+                                        id="input_firstname"
+                                        class="form-control s_website_form_input"
+                                        type="text"
+                                        name="firstname"
+                                        required=""
+                                        placeholder=""
+                                    />
+                                </div>
+
+                                <!-- Last Name -->
+                                <div
+                                    data-name="Field"
+                                    class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required"
+                                    data-type="char"
+                                    data-translated-name="Field"
+                                >
+                                    <label
+                                        class="s_website_form_label"
+                                        style="width: 1000px !important;"
+                                        for="input_lastname"
+                                    >
+                                        <span
+                                            class="s_website_form_label_content"
+                                        >Last Name</span>
+                                        <span class="s_website_form_mark"> *</span>
+                                    </label>
+                                    <input
+                                        id="input_lastname"
+                                        class="form-control s_website_form_input"
+                                        type="text"
+                                        name="lastname"
+                                        required=""
+                                        placeholder=""
+                                    />
+                                </div>
+
+                                <!-- Email -->
+                                <div
+                                    data-name="Field"
+                                    class="s_website_form_field mb-3 col-12 s_website_form_model_required"
+                                    data-type="email"
+                                    data-translated-name="Field"
+                                >
+                                    <label
+                                        class="s_website_form_label"
+                                        style="width: 1000px !important;"
+                                        for="o7uojnhe9zhs"
+                                    >
+                                        <span
+                                            class="s_website_form_label_content"
+                                        >Your Email</span>
+                                        <span class="s_website_form_mark"> *</span>
+                                    </label>
+                                    <input
+                                        class="form-control s_website_form_input"
+                                        type="email"
+                                        name="email_from"
+                                        required=""
+                                        placeholder=""
+                                        id="o7uojnhe9zhs"
+                                        data-fill-with="email"
+                                    />
+                                </div>
+
+                                <!-- Selection Field: I am ... -->
+                                <div
+                                    data-name="Field"
+                                    class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required"
+                                    data-type="many2one"
+                                    data-translated-name="Field"
+                                >
+                                    <label
+                                        class="s_website_form_label"
+                                        style="width: 1000px !important;"
+                                        for="input_i_am"
+                                    >
+                                        <span
+                                            class="s_website_form_label_content"
+                                        >I am ...</span>
+                                        <span class="s_website_form_mark"> *</span>
+                                    </label>
+                                    <select
+                                        id="input_i_am"
+                                        class="form-select s_website_form_input"
+                                        name="ftm_belgium_vs_non_belgium"
+                                        required=""
+                                    >
+                                        <option
+                                            value=""
+                                            disabled=""
+                                            selected=""
+                                        >Please Select</option>
+                                        <option
+                                            value="a Belgian student"
+                                        >a Belgian student</option>
+                                        <option
+                                            value="a EU/EEA student"
+                                        >an EU/EEA student</option>
+                                        <option
+                                            value="a Non-EU/EEA student"
+                                        >a non-EU/EEA student</option>
+                                    </select>
+                                </div>
+
+                                <!-- Consent checkbox 1 -->
+                                <div
+                                    data-name="Field"
+                                    class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required"
+                                    data-type="boolean"
+                                    data-translated-name="Field"
+                                >
+                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                        <div class="col-sm">
+                                            <div class="form-check">
+                                                <input
+                                                    id="Permission for AMS to provide requested information"
+                                                    type="checkbox"
+                                                    class="form-check-input s_website_form_input"
+                                                    name="Permission for AMS to provide requested information"
+                                                    required=""
+                                                />
+                                            </div>
+                                        </div>
+                                        <label
+                                            class="col-sm-auto s_website_form_label"
+                                            style="width: 1000px !important;"
+                                            for="Permission for AMS to provide requested information"
+                                        >
+                                            <span
+                                                class="s_website_form_label_content"
+                                            >I grant
+                                                permission to AMS to
+                                                provide me with the requested information</span>
+                                            <span class="s_website_form_mark"> *</span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Consent checkbox 2 -->
+                                <div
+                                    data-name="Field"
+                                    class="s_website_form_field mb-3 col-12 s_website_form_custom"
+                                    data-type="boolean"
+                                    data-translated-name="Field"
+                                >
+                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                        <div class="col-sm">
+                                            <div class="form-check">
+                                                <input
+                                                    id="Consent for newsletter"
+                                                    type="checkbox"
+                                                    class="form-check-input s_website_form_input"
+                                                    name="Consent for newsletter"
+                                                />
+                                            </div>
+                                        </div>
+                                        <label
+                                            class="col-sm-auto s_website_form_label"
+                                            style="width: 1000px !important;"
+                                            for="Consent for newsletter"
+                                        >
+                                            <span
+                                                class="s_website_form_label_content"
+                                            >I'd like to
+                                                receive the corporate
+                                                newsletter</span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Consent checkbox 3 -->
+                                <div
+                                    data-name="Field"
+                                    class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required"
+                                    data-type="boolean"
+                                    data-translated-name="Field"
+                                >
+                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                        <div class="col-sm">
+                                            <div class="form-check">
+                                                <input
+                                                    id="Permission for AMS to store
+                        and process personal data"
+                                                    type="checkbox"
+                                                    class="form-check-input s_website_form_input"
+                                                    name="Permission for AMS to store
+                        and process personal data"
+                                                    required=""
+                                                />
+                                            </div>
+                                        </div>
+                                        <label
+                                            class="col-sm-auto s_website_form_label"
+                                            style="width: 1000px !important;"
+                                            for="Permission for AMS to store
+                        and process personal data"
+                                        >
+                                            <span
+                                                class="s_website_form_label_content"
+                                            >I grant
+                                                permission to AMS to store
+                                                and process my personal data</span>
+                                            <span class="s_website_form_mark"> *</span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Two required hidden fields -->
+                                <div
+                                    data-name="Field"
+                                    class="s_website_form_field mb-3 col-12 s_website_form_model_required s_website_form_field_hidden"
+                                    data-type="char"
+                                    data-translated-name="Field"
+                                >
+                                    <label
+                                        class="s_website_form_label"
+                                        style="width: 1000px !important;"
+                                        for="ohzsl1g4bsm9"
+                                    >
+                                        <span
+                                            class="s_website_form_label_content"
+                                        >Page title</span>
+                                        <span class="s_website_form_mark"> *</span>
+                                    </label>
+                                    <input
+                                        class="form-control s_website_form_input"
+                                        type="text"
+                                        required=""
+                                        name="name"
+                                        value="Insert page title here"
+                                        placeholder=""
+                                        id="ohzsl1g4bsm9"
+                                    />
+                                </div>
+                                <div
+                                    data-name="Field"
+                                    class="s_website_form_field mb-3 col-12 s_website_form_field_hidden"
+                                    data-type="many2many"
+                                    data-translated-name="Field"
+                                >
+                                    <label
+                                        class="s_website_form_label"
+                                        style="width: 1000px !important;"
+                                        for="ogtb0041ynpi"
+                                    >
+                                        <span
+                                            class="s_website_form_label_content"
+                                        >Tags</span>
+                                    </label>
+                                    <div
+                                        class="row s_col_no_resize s_col_no_bgcolor s_website_form_multiple"
+                                        data-name="tag_ids"
+                                        data-display="horizontal"
+                                    >
+                                        <div class="checkbox col-12 col-lg-4 col-md-6">
+                                            <div class="form-check">
+                                                <input
+                                                    type="checkbox"
+                                                    class="s_website_form_input form-check-input"
+                                                    id="ogtb0041ynpi0"
+                                                    name="tag_ids"
+                                                    value="9"
+                                                >
+                                                    <label
+                                                        class="form-check-label s_website_form_check_label"
+                                                        for="ogtb0041ynpi0"
+                                                    >Full Time Master</label>
+                                                </input>
+                                            </div>
+                                        </div>
+                                        <div class="checkbox col-12 col-lg-4 col-md-6">
+                                            <div class="form-check">
+                                                <input
+                                                    type="checkbox"
+                                                    class="s_website_form_input form-check-input"
+                                                    id="ogtb0041ynpi1"
+                                                    name="tag_ids"
+                                                    checked="checked"
+                                                    value="10"
+                                                >
+                                                    <label
+                                                        class="form-check-label s_website_form_check_label"
+                                                        for="ogtb0041ynpi1"
+                                                    >Executive Master</label>
+                                                </input>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Privacy note -->
+                                <div
+                                    class="hs-richtext"
+                                    style="padding-left: 1rem; padding-right: 1rem;"
+                                >
+                                    <p
+                                        style="font-size: 0.85rem; color: #555;"
+                                    > For more
+                                        information on how to unsubscribe, our privacy practices,
+                                        and how we are committed to protecting and respecting your
+                                        privacy, please review our <a
+                                        href="https://www.antwerpmanagementschool.be/en/privacy"
+                                        target="_blank"
+                                        rel="noopener"
+                                        style="text-decoration: underline;"
+                                    >Privacy
+                                        Policy</a>. </p>
+                                </div>
+
+                                <!-- Submit button -->
+                                <div
+                                    class="mb-0 py-2 col-12 s_website_form_submit text-end s_website_form_no_submit_label submit-button"
+                                    data-name="Submit Button"
+                                >
+                                    <div
+                                        style="width: 200px;"
+                                        class="s_website_form_label"
+                                    />
+                                    <span id="s_website_form_result" />
+                                    <button
+                                        type="submit"
+                                        class="s_website_form_send o_default_snippet_text btn btn-primary px-4"
+                                    >
+                                        Download the brochure
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

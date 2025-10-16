@@ -1,0 +1,57 @@
+<odoo>
+    <!-- Snippet group and snippet registration into website snippets -->
+    <template id="snippets" inherit_id="website.snippets" name="AMS Custom Blocks">
+        <!-- Create a snippet group called AMS -->
+        <xpath expr="//snippets[@id='snippet_groups']/*[1]" position="before">
+            <t
+                snippet-group="AMS"
+                t-snippet="website.s_snippet_group"
+                string="AMS Custom Blocks"
+                t-thumbnail="/xx_website/static/src/img/s_airproof_group_thumbnail.svg"
+            />
+        </xpath>
+        <!-- Register your custom snippets in the AMS group -->
+        <xpath expr="//snippets[@id='snippet_structure']/*[1]" position="before">
+            <t
+                t-snippet="xx_website.s_ams_master_brochure"
+                string="AMS PTP Brochure"
+                group="AMS"
+                t-thumbnail="/xx_website/static/src/img/s_airproof_snippet.svg"
+            >
+                <keywords>brochure,master,ams,ptp</keywords>
+            </t>
+            <t
+                t-snippet="xx_website.s_ams_master_brochure_v2"
+                string="AMS Master Global Supply Chain Management"
+                group="AMS"
+                t-thumbnail="/xx_website/static/src/img/s_airproof_snippet.svg"
+            >
+                <keywords>supply chain, master, mgscm</keywords>
+            </t>
+            <t
+                t-snippet="xx_website.s_ams_master_brochure_v3"
+                string="AMS Digital Leadership Brochure"
+                group="AMS"
+                t-thumbnail="/xx_website/static/src/img/s_airproof_snippet.svg"
+            >
+                <keywords>digital leadership, ams, brochure</keywords>
+            </t>
+            <t
+                t-snippet="xx_website.s_ams_contactperson_overlay"
+                string="AMS Contact Person Overlay"
+                group="AMS"
+                t-thumbnail="/xx_website/static/src/img/s_airproof_snippet.svg"
+            >
+                <keywords>contact,person,form,overlay</keywords>
+            </t>
+            <t
+                t-snippet="xx_website.s_custom_footer"
+                string="AMS custom footer"
+                group="AMS"
+                t-thumbnail="/xx_website/static/src/img/s_airproof_snippet.svg"
+            >
+                <keywords>contact,person,form,overlay</keywords>
+            </t>
+        </xpath>
+    </template>
+</odoo>

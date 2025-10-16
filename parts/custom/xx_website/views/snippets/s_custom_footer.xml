@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template id="s_custom_footer" name="Custom Footer">
+        <section
+            class="footer-container-wrapper"
+            style="padding-left: 6.25%; padding-right: 6.25%;"
+        >
+            <div class="footer-container container-fluid">
+                <div class="row">
+                    <div class="col-12 subscribe-wrapper footer-grid">
+                        <div class="row">
+                            <div
+                                class="col-md-6 black-bg d-flex flex-column"
+                                style="padding-right: 0 !important;"
+                            >
+                                <div class="p-4">
+                                    <h1>Register for our<br />newsletter</h1>
+                                    <p
+                                        style="margin-top: 1rem;"
+                                    >Receive updates for the topic of
+                                        your choice.</p>
+                                </div>
+                                <div class="mt-auto d-flex justify-content-end">
+                                    <a
+                                        href="https://offer.antwerpmanagementschool.be/en/subscribe-for-our-newsletters"
+                                        class="button button--nordic updates-button"
+                                        title="Receive updates"
+                                        target="_blank"
+                                        rel="noopener"
+                                        style="padding: 2.5rem 4rem 2.5rem 4rem;"
+                                    > Receive updates
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 right-image p-0">
+                                <img
+                                    src="/xx_website/static/src/img/subscribe_image.jpg"
+                                    alt="subscribe-image"
+                                    title="subscribe-image"
+                                    loading="lazy"
+                                    style="width: 100%; height: 100%; border:0;"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row copy-wrapper py-3 text-center text-md-start">
+                    <div
+                        class="col-md-4 d-flex justify-content-center justify-content-md-start align-items-center"
+                    >
+                        <span>© Antwerp Management School 2025</span>
+                    </div>
+                    <div class="col-md-4 d-flex justify-content-center text-center">
+                        <p>Powered by the University of Antwerp</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

@@ -1,0 +1,758 @@
+<odoo>
+    <template id="s_ams_master_brochure_v3" name="AMS PTP brochure cover">
+        <section
+            class="s_ams_master_digital_leadership_v3 o_cc o_cc6"
+            data-name="AMS Executive Master Digital Leadership &amp; Transformation Brochure v3"
+            data-snippet="s_ams_master_digital_leadership_v4"
+            style="margin-left: 6.25%; margin-right: 6.25%; font-family: Arial, sans-serif;"
+        >
+            <div
+                class="container-fluid"
+                style="padding-right: 0 !important; padding-left: 0 !important;"
+            >
+                <!-- Top Full-width Banner with Title and Subtitle -->
+                <div
+                    style="position: relative; color: #000; text-align: left; padding-top: 6rem; padding-bottom: 6rem; overflow: hidden;"
+                >
+                    <img
+                        src="/xx_website/static/src/img/banner.jpg"
+                        alt="Banner Image"
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; pointer-events: auto;"
+                    />
+
+                    <div
+                        style="position: relative; z-index: 1; padding-left: 1rem; padding-right: 1rem;"
+                    >
+                        <h1
+                            style="
+        display: inline-block;
+        padding: 0.35rem 0.8rem;
+        max-width: 60%;
+        line-height: 1.1;
+        margin-bottom: 1rem;
+        color: #000;"
+                        >
+                            <span style="background-color: #c8c3e6;">
+                                Executive Master in Digital Leadership &amp; Transformation
+                            </span>
+                        </h1>
+                        <h3
+                            style="
+        padding: 1rem 1.5rem;
+        max-width: 40%;
+        margin-top: 0;
+        line-height: 1.3;"
+                        >
+                            <span
+                                style="color: #ffffff; background-color: rgba(38, 12, 12, 0.25);"
+                            >
+                                Part-time Executive Master &amp; Master Classes <br
+                            />for
+                                experienced professionals </span>
+                        </h3>
+                    </div>
+                </div>
+
+                <!-- Main content row: specs on left, form on right -->
+                <div class="row" style="--gutter-x: 0px !important;">
+                    <!-- Left Column: Program specs and description -->
+                    <div
+                        class="col-lg-7 px-4"
+                        style="font-family: Arial, sans-serif; color: #000; margin-top:20px"
+                    >
+                        <div
+                            class="specs two-col"
+                            style="display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; font-size: 1rem;"
+                        >
+                            <div class="spec-item" style="flex: 1 1 45%;"><strong
+                            >Start:</strong>
+                                October 9, 2025</div>
+                            <div class="spec-item" style="flex: 1 1 45%;"><strong
+                            >Duration:</strong>
+                                1,5 years</div>
+                            <div class="spec-item" style="flex: 1 1 45%;"><strong
+                            >Accredited by:</strong>
+                                AACSB, NVAO</div>
+                            <div class="spec-item" style="flex: 1 1 45%;"><strong
+                            >Ranking
+                                Eduniversal:</strong> 1st in Belgium, 5th in Western Europe</div>
+                        </div>
+                        <hr style="border-color: #ccc; margin-bottom: 2rem;" />
+                        <div style="margin-bottom: 2rem;">
+                            <h2
+                                style="font-size: 2rem; margin-bottom: 1rem;"
+                            >Digital Leadership
+                                calls for
+                                e-leadership education</h2>
+                            <p
+                            >Do you want to have more impact in your organization and <strong
+                            >build
+                                the bridge
+                                    between IT and the business</strong> in order to achieve maximum
+                                alignment and to <strong>create
+                                    value out of digital transformation</strong>?</p>
+                            <p>Discover our <strong>executive master program in digital
+                                transformation.</strong> Over a solid 2-year period, studying
+                                part-time, you immerse in an international business learning
+                                environment with open-minded peers coming from many different
+                                organizations and backgrounds.</p>
+                            <p
+                            >We promise you a development trajectory where we not only deepen your
+                                knowledge but also broaden your skills and expertise to effectively
+                                lead in today’s fast evolving digital environment. We offer a
+                                multitude of perspectives (<strong>IT Management, IT
+                                    Governance and Assurance, Enterprise IT Architecture and IT Risk
+                                &amp; Cyber
+                                    Security Management</strong>) and practical tools to profoundly
+                                impact your business acumen and manage digital innovation processes.</p>
+                        </div>
+                        <div style="margin-bottom: 2rem;">
+                            <h2
+                                style="font-size: 1.6rem; margin-bottom: 1rem;"
+                            >Curious to learn
+                                more about our
+                                program?</h2>
+                            <p
+                            >Just complete this form and receive a brochure containing the
+                                following
+                                information:</p>
+                            <ul style="padding-left: 1.25rem; margin-top: 0;">
+                                <li>The <strong
+                                >program design &amp; curriculum</strong> of the
+                                    different master tracks;</li>
+                                <li>The specific <strong
+                                >learning objectives</strong> per master
+                                    program;</li>
+                                <li
+                                >An overview of the business &amp; IT program portfolio and
+                                    module layout;</li>
+                                <li
+                                >The variety of topics that will be focused on during the
+                                    courses;</li>
+                                <li><strong
+                                >Practical info</strong>: tuition fee, dates, schedule,
+                                    ..</li>
+                            </ul>
+                        </div>
+                        <div style="margin-bottom: 2rem;">
+                            <h2
+                                style="font-size: 1.6rem; margin-bottom: 1rem;"
+                            >Testimonials</h2>
+                            <p>We gave the floor to <strong
+                            >Ingrid Croket, alumna at the Executive
+                                Master in
+                                    Enterprise IT Architecture and Yannick Herrebaut, alumnus at the
+                                Executive Master in
+                                    IT Risk &amp; Cyber Security Management</strong> and asked them
+                                to share their experiences.</p>
+                        </div>
+                        <div class="hs-video-widget" style="margin-bottom: 2rem;">
+                            <div
+                                style="max-width: 100%; margin: 0 auto; position: relative; padding-bottom: 56.25%; height: 0;"
+                            >
+                                <iframe
+                                    src="https://play.hubspotvideo.com/v/1874850/id/165914978831?play_button_color=ffffff&amp;parentOrigin=https%3A%2F%2Foffer.antwerpmanagementschool.be&amp;renderContext=hubl-iframe&amp;locale=en#hsvid=4a695a7a-b235-49a8-8e18-9f1e90cd1d23"
+                                    title="HubSpot Video"
+                                    loading="lazy"
+                                    allow="autoplay; fullscreen"
+                                    sandbox="allow-forms allow-scripts allow-same-origin allow-popups"
+                                    style="position: absolute; width: 100%; height: 100%; left: 0; top: 0; border: none;"
+                                />
+                            </div>
+                        </div>
+                        <hr style="margin-bottom: 2rem; border-color: #ccc;" />
+                        <div>
+                            <h4
+                                style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem;"
+                            >Join
+                                our info
+                                sessions or get in touch</h4>
+                            <p>During the virtual info session, you will ...</p>
+                            <ul>
+                                <li>Learn about the <strong
+                                >design and content logic</strong> of our
+                                    executive master degree in Digital Leadership &amp;
+                                    Transformation and the individual modules</li>
+                                <li
+                                >Get the opportunity to ask all questions related to the programs</li>
+                                <li
+                                >Discover how our programs will impact your future.</li>
+                            </ul>
+                            <p
+                            >Your host is the program director and often an alumnus.</p>
+                            <p>
+                                <a
+                                    href="/en/info-sessions-leading-digital-transformation"
+                                    style="font-weight: 700; color: #004d99; text-decoration: underline;"
+                                    rel="noopener"
+                                >Register for an online info session &gt;</a>
+                            </p>
+
+                            <h4
+                                style="font-size: 1.25rem; font-weight: 700; margin-top: 2rem; margin-bottom: 0.5rem;"
+                            >Do
+                                you prefer a personal meeting?</h4>
+                            <p><a
+                                href="mailto:barbara.vandyck@ams.ac.be"
+                                style="font-weight: 700; color: #004d99; text-decoration: underline;"
+                                rel="noopener"
+                            >Send me an email</a> if you prefer a personal
+                                meeting. I'm happy to share with you all relevant information
+                                regarding these programs and the individual modules. You will have
+                                the opportunity to ask questions about the program so you will get
+                                an idea of how this program will impact your personal development
+                                and career.</p>
+                        </div>
+                        <table
+                            width="100%"
+                            style="max-width: 1200px; margin: 2rem auto 0 auto; font-family: Arial, sans-serif; border-collapse: collapse;"
+                            role="presentation"
+                            cellspacing="0"
+                        >
+                            <tbody>
+                                <tr>
+                                    <td
+                                        colspan="3"
+                                        style="text-align: center; padding: 20px 0; font-family: Arial, sans-serif;"
+                                    >
+                                        <h3
+                                            style="margin: 0; font-size: 1.25rem;"
+                                        >Program advisors
+                                            – Executive
+                                            Education</h3>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        align="center"
+                                        style="width: 33.33%; padding: 10px;"
+                                    >
+                                        <img
+                                            src="/xx_website/static/src/img/barbra_van_den_meerendonk.png"
+                                            alt="Barbra van den Meerendonk"
+                                            width="120"
+                                            height="120"
+                                            style="border-radius: 50%; display: block; margin: 0 auto;"
+                                        />
+                                        <p
+                                            style="margin-top: 10px; font-size: 1rem;"
+                                        >Barbra van den
+                                            Meerendonk</p>
+                                    </td>
+                                    <td
+                                        align="center"
+                                        style="width: 33.33%; padding: 10px;"
+                                    >
+                                        <img
+                                            src="/xx_website/static/src/img/meryliis_moistlik.png"
+                                            alt="Meryliis Moistlik"
+                                            width="120"
+                                            height="120"
+                                            style="border-radius: 50%; display: block; margin: 0 auto;"
+                                        />
+                                        <p
+                                            style="margin-top: 10px; font-size: 1rem;"
+                                        >Meryliis
+                                            Moistlik</p>
+                                    </td>
+                                    <td
+                                        align="center"
+                                        style="width: 33.33%; padding: 10px;"
+                                    >
+                                        <img
+                                            src="/xx_website/static/src/img/margo_peeters.png"
+                                            alt="Margo Peeters"
+                                            width="120"
+                                            height="120"
+                                            style="border-radius: 50%; display: block; margin: 0 auto;"
+                                        />
+                                        <p
+                                            style="margin-top: 10px; font-size: 1rem;"
+                                        >Margo Peeters</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        colspan="3"
+                                        style="padding: 20px; font-size: 1rem; text-align: left;"
+                                    >
+                                        <p style="margin: 0;">
+                                            <strong>You can reach us at:</strong>
+                                        </p>
+                                        <p style="margin: 5px 0;"> Email: <a
+                                            href="mailto:executive.education@ams.ac.be"
+                                            style="color: #004d99; text-decoration: none;"
+                                        >
+                                            executive.education@ams.ac.be</a><br
+                                        /> Tel: <a
+                                            href="tel:+3232651301"
+                                            style="color: #004d99; text-decoration: none;"
+                                            rel="noopener"
+                                        >+32 (0) 3 265 13 01</a>
+                                        </p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Right Column: Brochure download form -->
+                    <div
+                        class="col-lg-5 s_website_form"
+                        data-vcss="001"
+                        data-snippet="s_website_form"
+                        data-name="Form"
+                        style="background-color: #c8c3e6; z-index: 1; margin-top: -140px;"
+                    >
+                        <div
+                            style="position: sticky; top: 0px; padding: 2rem 2.5rem;  z-index: 1;"
+                        >
+                            <form
+                                action="/website/form/"
+                                method="post"
+                                enctype="multipart/form-data"
+                                class="o_mark_required custom-brochure-form-cover s_website_form"
+                                data-mark="*"
+                                data-pre-fill="true"
+                                data-model_name="crm.lead"
+                                data-success-mode="redirect"
+                                data-success-page="/contactus-thank-you"
+                                novalidate=""
+                            >
+                                <!-- form fields here -->
+                                <h2 style="color: #000;">Download the brochure</h2>
+                                <div class="s_website_form_rows row s_col_no_bgcolor">
+                                    <!-- First Name -->
+                                    <div
+                                        data-name="Field"
+                                        class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required"
+                                        data-type="char"
+                                        data-translated-name="Field"
+                                    >
+                                        <label
+                                            class="s_website_form_label"
+                                            style="width: 1000px !important;"
+                                            for="input_firstname"
+                                        >
+                                            <span
+                                                class="s_website_form_label_content"
+                                            >First Name</span>
+                                            <span class="s_website_form_mark"> *</span>
+                                        </label>
+                                        <input
+                                            id="input_firstname"
+                                            class="form-control s_website_form_input"
+                                            type="text"
+                                            name="First name"
+                                            required=""
+                                            placeholder=""
+                                        />
+                                    </div>
+
+                                    <!-- Last Name -->
+                                    <div
+                                        data-name="Field"
+                                        class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required"
+                                        data-type="char"
+                                        data-translated-name="Field"
+                                    >
+                                        <label
+                                            class="s_website_form_label"
+                                            style="width: 1000px !important;"
+                                            for="input_lastname"
+                                        >
+                                            <span
+                                                class="s_website_form_label_content"
+                                            >Last Name</span>
+                                            <span class="s_website_form_mark"> *</span>
+                                        </label>
+                                        <input
+                                            id="input_lastname"
+                                            class="form-control s_website_form_input"
+                                            type="text"
+                                            name="Last name"
+                                            required=""
+                                            placeholder=""
+                                        />
+                                    </div>
+
+                                    <!-- Email -->
+                                    <div
+                                        data-name="Field"
+                                        class="s_website_form_field mb-3 col-12 s_website_form_model_required"
+                                        data-type="email"
+                                        data-translated-name="Field"
+                                    >
+                                        <label
+                                            class="s_website_form_label"
+                                            style="width: 1000px !important;"
+                                            for="o7uojnhe9zhs"
+                                        >
+                                            <span
+                                                class="s_website_form_label_content"
+                                            >Your Email</span>
+                                            <span class="s_website_form_mark"> *</span>
+                                        </label>
+                                        <input
+                                            class="form-control s_website_form_input"
+                                            type="email"
+                                            name="email_from"
+                                            required=""
+                                            placeholder=""
+                                            id="o7uojnhe9zhs"
+                                            data-fill-with="email"
+                                        />
+                                    </div>
+
+                                    <div
+                                        data-name="Field"
+                                        class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required"
+                                        data-type="tel"
+                                        data-translated-name="Field"
+                                    >
+                                        <label
+                                            class="s_website_form_label"
+                                            style="width: 1000px !important;"
+                                            for="oo6pdsiksfjk"
+                                        >
+                                            <span
+                                                class="s_website_form_label_content"
+                                            >Phone Number</span>
+                                            <span class="s_website_form_mark"> *</span>
+                                        </label>
+                                        <input
+                                            class="form-control s_website_form_input"
+                                            type="tel"
+                                            name="phone"
+                                            placeholder=""
+                                            id="oo6pdsiksfjk"
+                                            data-fill-with="phone"
+                                            required=""
+                                        />
+                                    </div>
+
+                                    <div
+                                        data-name="Field"
+                                        class="s_website_form_field mb-3 col-12 s_website_form_custom"
+                                        data-type="char"
+                                        data-translated-name="Field"
+                                    >
+                                        <label
+                                            class="s_website_form_label"
+                                            style="width: 1000px !important;"
+                                            for="oaf69b87bob8"
+                                        >
+                                            <span
+                                                class="s_website_form_label_content"
+                                            >Linkedin
+                                                profile</span>
+                                        </label>
+                                        <input
+                                            class="form-control s_website_form_input"
+                                            type="text"
+                                            name="Linkedin profile"
+                                            value=""
+                                            placeholder=""
+                                            id="oaf69b87bob8"
+                                        />
+                                    </div>
+                                    <div
+                                        data-name="Field"
+                                        class="hs_which_it_master_interested hs-fieldtype-checkbox field hs-form-field mb-3 s_website_form_custom"
+                                        data-type="many2many"
+                                        data-translated-name="Field"
+                                    >
+                                        <label
+                                            for="Interested domain(s)"
+                                            class="form-label"
+                                        >In
+                                            which domain(s) are you interested?</label>
+                                        <ul
+                                            class="inputs-list multi-container"
+                                            role="checkbox"
+                                            style="list-style: none; padding-left: 0;"
+                                        >
+                                            <li class="hs-form-checkbox">
+                                                <label
+                                                    for="interest0"
+                                                    class="form-check-label"
+                                                >
+                                                    <input
+                                                    id="interest0"
+                                                    class="form-check-input s_website_form_input"
+                                                    type="checkbox"
+                                                    name="Interested domain(s)"
+                                                    value="IT Management"
+                                                /> IT Management </label>
+                                            </li>
+                                            <li class="hs-form-checkbox">
+                                                <label
+                                                    for="interest1"
+                                                    class="form-check-label"
+                                                >
+                                                    <input
+                                                    id="interest1"
+                                                    class="form-check-input s_website_form_input"
+                                                    type="checkbox"
+                                                    name="Interested domain(s)"
+                                                    value="IT Risk &amp; Cyber Security Management"
+                                                />
+                                                    IT Risk &amp; Cyber Security Management </label>
+                                            </li>
+                                            <li class="hs-form-checkbox">
+                                                <label
+                                                    for="interest2"
+                                                    class="form-check-label"
+                                                >
+                                                    <input
+                                                    id="interest2"
+                                                    class="form-check-input s_website_form_input"
+                                                    type="checkbox"
+                                                    name="Interested domain(s)"
+                                                    value="Enterprise IT Architecture"
+                                                />
+                                                    Enterprise IT Architecture </label>
+                                            </li>
+                                            <li class="hs-form-checkbox">
+                                                <label
+                                                    for="interest3"
+                                                    class="form-check-label"
+                                                >
+                                                    <input
+                                                    id="interest3"
+                                                    class="form-check-input s_website_form_input"
+                                                    type="checkbox"
+                                                    name="Interested domain(s)"
+                                                    value="IT Governance &amp; Assurance"
+                                                /> IT
+                                                    Audit &amp; Assurance </label>
+                                            </li>
+                                            <li class="hs-form-checkbox">
+                                                <label
+                                                    for="interest4"
+                                                    class="form-check-label"
+                                                >
+                                                    <input
+                                                    id="interest4"
+                                                    class="form-check-input s_website_form_input"
+                                                    type="checkbox"
+                                                    name="Interested domain(s)"
+                                                    value="I haven't decided yet"
+                                                /> I haven't
+                                                    decided yet </label>
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                    <div
+                                        data-name="Field"
+                                        class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required"
+                                        data-type="boolean"
+                                        data-translated-name="Field"
+                                    >
+                                        <div
+                                            class="row s_col_no_resize s_col_no_bgcolor"
+                                        >
+                                            <div class="col-sm">
+                                                <div class="form-check">
+                                                    <input
+                                                        type="checkbox"
+                                                        value="Yes"
+                                                        class="s_website_form_input form-check-input"
+                                                        name="I grant permission to AMS to provide me with the requested information"
+                                                        required="1"
+                                                        id="ojozoez5b20d"
+                                                    />
+                                                </div>
+                                            </div>
+                                            <label
+                                                class="col-sm-auto s_website_form_label form-check-label"
+                                                style="width: 1000px !important;"
+                                                for="ojozoez5b20d"
+                                            >
+                                                <span
+                                                    class="s_website_form_label_content"
+                                                >I grant
+                                                    permission to AMS to
+                                                    provide me with the requested information</span>
+                                                <span
+                                                    class="s_website_form_mark"
+                                                > *</span>
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        data-name="Field"
+                                        class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required"
+                                        data-type="boolean"
+                                        data-translated-name="Field"
+                                    >
+                                        <div
+                                            class="row s_col_no_resize s_col_no_bgcolor"
+                                        >
+                                            <div class="col-sm">
+                                                <div class="form-check">
+                                                    <input
+                                                        type="checkbox"
+                                                        value="Yes"
+                                                        class="s_website_form_input form-check-input"
+                                                        name="I grant
+                                                    permission to AMS to store
+                                                    and process my personal data"
+                                                        required="1"
+                                                        id="ojozoez5b20d"
+                                                    />
+                                                </div>
+                                            </div>
+                                            <label
+                                                class="col-sm-auto s_website_form_label form-check-label"
+                                                style="width: 1000px !important;"
+                                                for="ojozoez5b20d"
+                                            >
+                                                <span
+                                                    class="s_website_form_label_content"
+                                                >I grant
+                                                    permission to AMS to store
+                                                    and process my personal data</span>
+                                                <span
+                                                    class="s_website_form_mark"
+                                                > *</span>
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <!-- Hidden Fields: Page title and Tags -->
+                                    <div
+                                        data-name="Field"
+                                        class="s_website_form_field mb-3 col-12 s_website_form_model_required s_website_form_field_hidden"
+                                        data-type="char"
+                                        data-translated-name="Field"
+                                    >
+                                        <label
+                                            class="s_website_form_label"
+                                            style="width: 1000px !important;"
+                                            for="ohzsl1g4bsm9"
+                                        >
+                                            <span
+                                                class="s_website_form_label_content"
+                                            >Page title</span>
+                                            <span class="s_website_form_mark"> *</span>
+                                        </label>
+                                        <input
+                                            class="form-control s_website_form_input"
+                                            type="text"
+                                            required=""
+                                            name="name"
+                                            value="Insert page title here"
+                                            placeholder=""
+                                            id="ohzsl1g4bsm9"
+                                        />
+                                    </div>
+                                    <div
+                                        data-name="Field"
+                                        class="s_website_form_field mb-3 col-12 s_website_form_field_hidden"
+                                        data-type="many2many"
+                                        data-translated-name="Field"
+                                    >
+                                        <label
+                                            class="s_website_form_label"
+                                            style="width: 1000px !important;"
+                                            for="ogtb0041ynpi"
+                                        >
+                                            <span
+                                                class="s_website_form_label_content"
+                                            >Tags</span>
+                                        </label>
+                                        <div
+                                            class="row s_col_no_resize s_col_no_bgcolor s_website_form_multiple"
+                                            data-name="tag_ids"
+                                            data-display="horizontal"
+                                        >
+                                            <div
+                                                class="checkbox col-12 col-lg-4 col-md-6"
+                                            >
+                                                <div class="form-check">
+                                                    <input
+                                                        type="checkbox"
+                                                        class="s_website_form_input form-check-input"
+                                                        id="ogtb0041ynpi0"
+                                                        name="tag_ids"
+                                                        value="9"
+                                                    >
+                                                        <label
+                                                            class="form-check-label s_website_form_check_label"
+                                                            for="ogtb0041ynpi0"
+                                                        >Full Time Master</label>
+                                                    </input>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="checkbox col-12 col-lg-4 col-md-6"
+                                            >
+                                                <div class="form-check">
+                                                    <input
+                                                        type="checkbox"
+                                                        class="s_website_form_input form-check-input"
+                                                        id="ogtb0041ynpi1"
+                                                        name="tag_ids"
+                                                        checked="checked"
+                                                        value="10"
+                                                    >
+                                                        <label
+                                                            class="form-check-label s_website_form_check_label"
+                                                            for="ogtb0041ynpi1"
+                                                        >Executive Master</label>
+                                                    </input>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Privacy Note -->
+                                    <div
+                                        class="hs-richtext"
+                                        style="padding-left: 1rem; padding-right: 1rem;"
+                                    >
+                                        <p
+                                            style="font-size: 0.85rem; color: #555;"
+                                        > For more
+                                            information on how to unsubscribe, our privacy
+                                            practices, and how we are committed to protecting and
+                                            respecting your privacy, please review our <a
+                                            href="https://www.antwerpmanagementschool.be/en/privacy"
+                                            target="_blank"
+                                            rel="noopener"
+                                            style="text-decoration: underline;"
+                                        >
+                                                Privacy Policy
+                                            </a>
+                                            . </p>
+                                    </div>
+
+                                    <!-- Submit button -->
+                                    <div
+                                        class="mb-0 py-2 col-12 s_website_form_submit text-end s_website_form_no_submit_label submit-button"
+                                        data-name="Submit Button"
+                                    >
+                                        <div
+                                            style="width: 200px;"
+                                            class="s_website_form_label"
+                                        />
+                                        <span id="s_website_form_result" />
+                                        <button
+                                            type="submit"
+                                            class="s_website_form_send o_default_snippet_text btn btn-primary px-4"
+                                        >
+                                            Download the brochure &amp; eligibility criteria
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

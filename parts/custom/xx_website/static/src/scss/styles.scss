@@ -1,0 +1,239 @@
+/* Submit button */
+.updates-button {
+    font-weight: 600;
+
+    &::after {
+        content: "→";
+        font-size: 1.4rem;
+        line-height: 1;
+        text-align: right;
+        color: rgb(0, 0, 0);
+
+        padding-left: 40px;
+    }
+}
+
+.custom-brochure-form {
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select {
+        width: 100%;
+        background: #fff;
+        border: none;
+        padding: 18px 20px;
+        font-size: 1rem;
+        box-shadow: none;
+        border-radius: 0;
+        appearance: none;
+    }
+
+    .whitening {
+        background-color: #ffffff !important;
+        margin-bottom: 20px !important;
+        padding: 0.625rem 1.125rem !important;
+    }
+
+    /* Style checkboxes */
+    .form-check-input {
+        width: 20px;
+        height: 20px;
+        margin-top: 3px;
+    }
+
+    .form-check-label {
+        margin-left: 10px;
+        cursor: pointer;
+        font-weight: normal;
+        line-height: 1.3;
+    }
+
+    /* Label styles */
+    label.form-label {
+        font-weight: 600;
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+        display: block;
+    }
+
+    /* Privacy note */
+    p {
+        font-size: 0.85rem;
+        color: #555;
+        margin-top: 0;
+        margin-bottom: 1.5rem;
+    }
+
+    /* Submit button */
+    button[type="submit"] {
+        background-color: #000;
+        border: none;
+        color: #fff;
+        font-weight: 600;
+        min-height: 120px;
+        padding: 40px 60px 40px 60px !important;
+        font-size: 1rem;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border-radius: 0;
+        transition: background-color 0.3s ease;
+
+        &::after {
+            content: "→";
+            font-size: 1.4rem;
+            line-height: 1;
+            text-align: right;
+            color: rgb(255, 255, 255);
+
+            padding-left: 40px;
+        }
+
+        &:hover {
+            background-color: #222;
+        }
+    }
+}
+
+.custom-brochure-form-cover {
+    border-radius: 4px;
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select {
+        width: 100%;
+        background: #fff;
+        border: none;
+        padding: 18px 20px;
+        font-size: 1rem;
+        box-shadow: none;
+        border-radius: 0;
+        appearance: none;
+    }
+
+    .whitening {
+        background-color: #ffffff;
+        margin-bottom: 20px;
+        padding: 0.625rem 1.125rem;
+    }
+
+    /* Style checkboxes */
+    .form-check-input {
+        width: 20px;
+        height: 20px;
+        margin-top: 3px;
+    }
+
+    .form-check-label {
+        margin-left: 10px;
+        cursor: pointer;
+        font-weight: normal;
+        line-height: 1.3;
+    }
+
+    /* Label styles */
+    label.form-label {
+        font-weight: 600;
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+        display: block;
+    }
+
+    /* Privacy note */
+    p {
+        font-size: 0.85rem;
+        color: #555;
+        margin-top: 0;
+        margin-bottom: 1.5rem;
+    }
+
+    /* Submit button */
+    button[type="submit"] {
+        background-color: #000;
+        border: none;
+        color: #fff;
+        font-weight: 600;
+        height: 120px;
+        padding: 40px 60px 40px 60px !important;
+        font-size: 1rem;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border-radius: 0;
+        transition: background-color 0.3s ease;
+
+        &::after {
+            content: "→";
+            font-size: 1.4rem;
+            line-height: 1;
+            text-align: right;
+            color: rgb(255, 255, 255);
+
+            padding-left: 40px;
+        }
+
+        &:hover {
+            background-color: #222;
+        }
+    }
+}
+
+/* Subscribe section */
+.subscribe-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    h3 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+        font-weight: 600;
+    }
+
+    p {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+        max-width: 90%;
+    }
+
+    .button {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background-color: #fff;
+        color: #000;
+        font-weight: 600;
+        padding: 1rem 2.5rem;
+        border-radius: 0;
+        position: relative;
+        text-decoration: none;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+            background-color: #eee;
+        }
+
+        &--nordic {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 1rem;
+        }
+
+        .c-btn__arrow {
+            svg {
+                fill: #000;
+                width: 1rem;
+                height: 1rem;
+            }
+        }
+    }
+}
+
+.black-bg {
+    background-color: #000;
+    color: #fff;
+    display: flex;
+}
