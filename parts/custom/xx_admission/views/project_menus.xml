@@ -16,20 +16,13 @@
     >
         <menuitem
             name="Admissions"
-            id="menu_projects"
+            id="menu_admission_projects"
             action="open_view_admission_all"
             sequence="1"
         />
         <menuitem
-            name="Admissions"
-            id="menu_projects_group_stage"
-            action="open_view_admission_all_group_stage"
-            groups="project.group_project_stages"
-            sequence="1"
-        />
-        <menuitem
             name="Configuration"
-            id="menu_menu_class_project_config"
+            id="menu_menu_admission_project_config"
             sequence="30"
         >
             <menuitem

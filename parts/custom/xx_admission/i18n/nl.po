@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-15 10:21+0000\n"
-"PO-Revision-Date: 2025-10-15 10:21+0000\n"
+"POT-Creation-Date: 2025-10-20 13:21+0000\n"
+"PO-Revision-Date: 2025-10-20 13:21+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -19,6 +19,27 @@ msgstr ""
 #: model:ir.model.constraint,message:xx_admission.constraint_xx_admission_tag_name_uniq
 msgid "A tag with the same name already exists."
 msgstr "Er bestaat al een label met dezelfde naam."
+
+#. module: xx_admission
+#: model:survey.question.answer,value:xx_admission.survey_admission_tags_q1_sug1
+#: model:survey.question.answer,value:xx_admission.survey_admission_tags_q2_sug1
+#: model:xx.admission.tag,name:xx_admission.admission_tag_1
+msgid "AT 1"
+msgstr ""
+
+#. module: xx_admission
+#: model:survey.question.answer,value:xx_admission.survey_admission_tags_q1_sug2
+#: model:survey.question.answer,value:xx_admission.survey_admission_tags_q2_sug2
+#: model:xx.admission.tag,name:xx_admission.admission_tag_2
+msgid "AT 2"
+msgstr ""
+
+#. module: xx_admission
+#: model:survey.question.answer,value:xx_admission.survey_admission_tags_q1_sug3
+#: model:survey.question.answer,value:xx_admission.survey_admission_tags_q2_sug3
+#: model:xx.admission.tag,name:xx_admission.admission_tag_3
+msgid "AT 3"
+msgstr ""
 
 #. module: xx_admission
 #: model:ir.model.fields.selection,name:xx_admission.selection__survey_survey__survey_type__admission
@@ -43,6 +64,7 @@ msgstr "Admissie beheerlijnen"
 #. module: xx_admission
 #: model:ir.actions.act_window,name:xx_admission.open_view_admission_tag
 #: model:ir.model,name:xx_admission.model_xx_admission_tag
+#: model:survey.question,title:xx_admission.survey_admission_tags_q1
 msgid "Admission Tag"
 msgstr "Admissie label"
 
@@ -51,10 +73,16 @@ msgstr "Admissie label"
 #: model:ir.model.fields,field_description:xx_admission.field_survey_question_answer__xx_admission_tag_ids
 #: model:ir.ui.menu,name:xx_admission.menu_admission_tags
 #: model:ir.ui.menu,name:xx_admission.menu_admission_tags_admission
+#: model:survey.question,title:xx_admission.survey_admission_tags_q2
 #: model_terms:ir.ui.view,arch_db:xx_admission.admission_tag_form_view
 #: model_terms:ir.ui.view,arch_db:xx_admission.admission_tag_list_view
 msgid "Admission Tags"
 msgstr "Admissie labels"
+
+#. module: xx_admission
+#: model:survey.survey,title:xx_admission.survey_admission_tags
+msgid "Admission Tags Survey"
+msgstr ""
 
 #. module: xx_admission
 #: model:ir.model.fields,field_description:xx_admission.field_project_project__xx_admission_fee_product_id
@@ -78,10 +106,8 @@ msgstr "Admission label dat gezet wordt nadat de admission fee betaald is"
 
 #. module: xx_admission
 #: model:ir.actions.act_window,name:xx_admission.open_view_admission_all
-#: model:ir.actions.act_window,name:xx_admission.open_view_admission_all_group_stage
+#: model:ir.ui.menu,name:xx_admission.menu_admission_projects
 #: model:ir.ui.menu,name:xx_admission.menu_main_admission
-#: model:ir.ui.menu,name:xx_admission.menu_projects
-#: model:ir.ui.menu,name:xx_admission.menu_projects_group_stage
 msgid "Admissions"
 msgstr "Admissies"
 
@@ -96,7 +122,7 @@ msgid "Color"
 msgstr "Kleur"
 
 #. module: xx_admission
-#: model:ir.ui.menu,name:xx_admission.menu_menu_class_project_config
+#: model:ir.ui.menu,name:xx_admission.menu_menu_admission_project_config
 msgid "Configuration"
 msgstr "Configuratie"
 
@@ -164,12 +190,12 @@ msgstr "Laatst bijgewerkt op"
 
 #. module: xx_admission
 #: model:ir.model.fields,field_description:xx_admission.field_xx_admission_tag__name
+#: model:survey.question,title:xx_admission.survey_admission_tags_q0
 msgid "Name"
 msgstr "Naam"
 
 #. module: xx_admission
 #: model_terms:ir.actions.act_window,help:xx_admission.open_view_admission_all
-#: model_terms:ir.actions.act_window,help:xx_admission.open_view_admission_all_group_stage
 msgid "No admissions found. Let's create one!"
 msgstr "Geen admissies gevonden. Maak er één aan!"
 
