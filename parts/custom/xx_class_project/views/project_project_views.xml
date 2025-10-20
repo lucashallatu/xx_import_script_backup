@@ -51,15 +51,21 @@
                         widget="many2many_tags"
                         readonly="1"
                     />
-                    <field name="xx_ects" invisible="xx_parent_ids" />
-                    <field name="xx_ects_course" invisible="not xx_parent_ids" />
-                    <field name="xx_mandatory_course" invisible="not xx_parent_ids" />
+                    <field name="xx_ects" invisible="xx_parent_ids or 1" />
+                    <field name="xx_ects_course" invisible="not xx_parent_ids or 1" />
+                    <field
+                        name="xx_mandatory_course"
+                        invisible="not xx_parent_ids or 1"
+                    />
                     <field
                         name="xx_teacher_ids"
                         widget="many2many_tags"
-                        invisible="not xx_parent_ids"
+                        invisible="not xx_parent_ids or 1"
                     />
-                    <field name="xx_teaching_format" invisible="not xx_parent_ids" />
+                    <field
+                        name="xx_teaching_format"
+                        invisible="not xx_parent_ids or 1"
+                    />
                 </group>
             </xpath>
             <xpath expr="//notebook//page[@name='analytic']" position="after">
@@ -141,7 +147,6 @@
                     widget="badge"
                     decoration-primary="xx_program_type == 'ftm'"
                     decoration-success="xx_program_type == 'exm'"
-                    decoration-danger="xx_program_type == 'emba'"
                     decoration-warning="xx_program_type == 'ephd'"
                 />
             </xpath>

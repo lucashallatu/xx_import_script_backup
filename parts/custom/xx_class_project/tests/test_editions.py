@@ -76,8 +76,8 @@ class EditionsTestCase(TransactionCase):
         )
 
         # Change parent program_type
-        self.edition1.write({"program_type": "emba"})
-        self.assertEqual(child_edition.program_type, "emba")
+        self.edition1.write({"program_type": "exm"})
+        self.assertEqual(child_edition.program_type, "exm")
 
         # Test with no children
         self.edition2.write({"program_type": "ephd"})  # Should not raise error

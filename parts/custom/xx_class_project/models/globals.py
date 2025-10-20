@@ -1,7 +1,6 @@
 PROGRAM_TYPE_SELECTION = [
     ("ftm", "FTM"),
     ("exm", "EXM"),
-    ("emba", "EMBA"),
     ("ephd", "ePHD"),
     ("other", "Other"),
 ]
