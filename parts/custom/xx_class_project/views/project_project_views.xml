@@ -43,7 +43,7 @@
                     <field
                         name="xx_edition_id"
                         domain="[('program_type', '=', xx_program_type)]"
-                        readonly="not xx_program_type"
+                        readonly="not xx_program_type or xx_parent_ids or xx_child_ids"
                     />
                     <field
                         name="xx_parent_ids"
@@ -85,6 +85,7 @@
                                 name="class_project_id"
                                 invisible="display_type"
                                 options="{'no_open': True, 'no_create': True}"
+                                domain="[('xx_edition_id', '=', parent.xx_edition_id), ('id', '!=', parent.id), ('id', 'not in', parent.xx_child_ids)]"
                             />
                         </list>
                     </field>
