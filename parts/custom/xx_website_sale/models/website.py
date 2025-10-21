@@ -1,6 +1,6 @@
 import base64
 
-from odoo import fields, models, tools
+from odoo import _lt, fields, models, tools
 
 
 class Website(models.Model):
@@ -21,3 +21,21 @@ class Website(models.Model):
             return base64.b64encode(f.read())
 
     xx_alternative_cart_icon = fields.Binary(string="Shopping cart icon", default=_default_favicon)
+
+    def _get_checkout_step_list(self):
+        res = super()._get_checkout_step_list()
+        for step in res:
+            step_routes, step_data = step
+            if "website_sale.cart" in step_routes:
+                step_data["main_button"] = _lt("Confirm")
+                step_data["back_button"] = False
+            if "website_sale.checkout" in step_routes or "website_sale.address" in step_routes:
+                step_data["name"] = _lt("Client Information")
+                step_data["main_button"] = _lt("Confirm")
+                step_data["back_button"] = _lt("Back to overview")
+            if "website_sale.extra_info" in step_routes:
+                step_data["main_button"] = _lt("Confirm")
+                step_data["back_button"] = _lt("Back to client information")
+            if "website_sale.payment" in step_routes:
+                step_data["back_button"] = _lt("Back to client information")
+        return res

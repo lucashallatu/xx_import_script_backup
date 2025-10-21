@@ -44,12 +44,69 @@
                 data-animation-selector=".o_wsale_product_images"
                 role="button"
                 id="add_to_cart"
-                t-attf-class="btn btn-primary js_check_product a-submit flex-grow-1"
+                t-attf-class="btn btn-primary js_check_product a-submit flex-grow-1 text-uppercase"
                 href="#"
             >
-                <i class="fa fa-shopping-cart me-2" />
-                Add to selection
+                Register Now
             </a>
+        </xpath>
+    </template>
+    <template id="navigation_buttons" inherit_id="website_sale.navigation_buttons">
+        <xpath expr="//div[@t-if='not hide_payment_button']" position="attributes">
+            <attribute
+                name="t-if"
+                add="step_specific_values['back_button']"
+                separator=" and "
+            />
+        </xpath>
+        <xpath
+            expr="//a[@t-att-href=&quot;step_specific_values['back_button_href']&quot;]"
+            position="attributes"
+        >
+            <attribute name="t-if">step_specific_values['back_button']</attribute>
+        </xpath>
+    </template>
+    <template id="cart" inherit_id="website_sale.cart">
+        <xpath expr="//t[@t-set='show_shorter_cart_summary']" position="before">
+            <t t-set="additional_title">Order Overview</t>
+        </xpath>
+    </template>
+    <template id="checkout" inherit_id="website_sale.checkout">
+        <xpath expr="//t[@t-set='additional_title']" position="attributes">
+            <attribute name="t-value">'Order Overview'</attribute>
+        </xpath>
+    </template>
+    <template id="extra_info" inherit_id="website_sale.extra_info">
+        <xpath expr="//t[@t-set='show_navigation_button']" position="before">
+            <t t-set="additional_title">Extra Info</t>
+        </xpath>
+        <xpath expr="//a[@name='website_sale_main_button']" position="attributes">
+            <attribute name="class">d-none</attribute>
+        </xpath>
+        <xpath expr="//a[@name='website_sale_main_button']" position="after">
+            <a
+                role="button"
+                name="website_sale_main_button"
+                class="s_website_form_send btn btn-primary order-lg-3 w-100 w-lg-auto ms-lg-auto"
+                href="/shop/confirm_order"
+            >
+                Confirm
+                <i class="fa fa-angle-right ms-2 fw-light" />
+            </a>
+        </xpath>
+        <xpath expr="//a[@href='/shop/checkout']" position="attributes">
+            <attribute name="class">d-none</attribute>
+        </xpath>
+        <xpath expr="//a[@href='/shop/checkout']" position="after">
+            <a href="/shop/checkout" class="text-center">
+                <i class="fa fa-angle-left me-2 fw-light" />
+                Return to client information
+            </a>
+        </xpath>
+    </template>
+    <template id="payment" inherit_id="website_sale.payment">
+        <xpath expr="//t[@t-set='additional_title']" position="attributes">
+            <attribute name="t-value">'Select Payment Method'</attribute>
         </xpath>
     </template>
     <template id="login" inherit_id="web.login">

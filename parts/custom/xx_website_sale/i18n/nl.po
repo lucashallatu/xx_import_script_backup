@@ -1,14 +1,13 @@
 # Translation of Odoo Server.
 # This file contains the translation of the following modules:
 # 	* xx_website_sale
-# 	* website_sale
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-14 10:13+0000\n"
-"PO-Revision-Date: 2025-10-14 10:13+0000\n"
+"POT-Creation-Date: 2025-10-21 08:22+0000\n"
+"PO-Revision-Date: 2025-10-21 08:22+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -17,13 +16,13 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: xx_website_sale
-#: model_terms:ir.ui.view,arch_db:xx_website_sale.product
+#: model_terms:ir.ui.view,arch_db:xx_website_sale.extra_info
 msgid ""
-"<i class=\"fa fa-shopping-cart me-2\"/>\n"
-"                Add to selection"
+"<i class=\"fa fa-angle-left me-2 fw-light\"/>\n"
+"                Return to client information"
 msgstr ""
-"<i class=\"fa fa-shopping-cart me-2\"/>\n"
-"                Toevoegen aan selectie"
+"<i class=\"fa fa-angle-left me-2 fw-light\"/>\n"
+"                Terug naar klantinformatie"
 
 #. module: xx_website_sale
 #: model_terms:ir.ui.view,arch_db:xx_website_sale.res_config_settings_view_form
@@ -31,14 +30,52 @@ msgid "AMS website settings"
 msgstr ""
 
 #. module: xx_website_sale
+#. odoo-python
+#: code:addons/xx_website_sale/models/website.py:0
+msgid "Back to client information"
+msgstr "Terug naar klantinformatie"
+
+#. module: xx_website_sale
+#. odoo-python
+#: code:addons/xx_website_sale/models/website.py:0
+msgid "Back to overview"
+msgstr "Terug naar overzicht"
+
+#. module: xx_website_sale
 #: model:ir.model.fields.selection,name:xx_website_sale.selection__website__xx_show_shopping_cart_header__show_alternative
 msgid "Change default shopping cart icon"
 msgstr "Wijzig standaard winkelmand icoon"
 
 #. module: xx_website_sale
+#. odoo-python
+#: code:addons/xx_website_sale/models/website.py:0
+msgid "Client Information"
+msgstr "Klantinformatie"
+
+#. module: xx_website_sale
 #: model:ir.model,name:xx_website_sale.model_res_config_settings
 msgid "Config Settings"
 msgstr "Configuratie-instellingen"
+
+#. module: xx_website_sale
+#. odoo-python
+#: code:addons/xx_website_sale/models/website.py:0
+msgid "Confirm"
+msgstr "Bevestigen"
+
+#. module: xx_website_sale
+#: model_terms:ir.ui.view,arch_db:xx_website_sale.extra_info
+msgid ""
+"Confirm\n"
+"                <i class=\"fa fa-angle-right ms-2 fw-light\"/>"
+msgstr ""
+"Bevestigen\n"
+"                <i class=\"fa fa-angle-right ms-2 fw-light\"/>"
+
+#. module: xx_website_sale
+#: model_terms:ir.ui.view,arch_db:xx_website_sale.extra_info
+msgid "Extra Info"
+msgstr ""
 
 #. module: xx_website_sale
 #: model:ir.model,name:xx_website_sale.model_ir_http
@@ -50,11 +87,15 @@ msgstr "HTTP routing"
 msgid "Hide shopping cart in header"
 msgstr "Verberg winkelmand in header"
 
-#. module: website_sale
-#. odoo-javascript
-#: code:addons/website_sale/static/src/js/website_sale_utils.js:0
-msgid "Item(s) added to your selection"
-msgstr "Item(s) toegevoegd aan jouw selectie"
+#. module: xx_website_sale
+#: model_terms:ir.ui.view,arch_db:xx_website_sale.cart
+msgid "Order Overview"
+msgstr "Besteloverzicht"
+
+#. module: xx_website_sale
+#: model_terms:ir.ui.view,arch_db:xx_website_sale.product
+msgid "Register Now"
+msgstr "Registeer nu"
 
 #. module: xx_website_sale
 #: model:ir.model.fields,field_description:xx_website_sale.field_res_config_settings__xx_alternative_cart_icon
