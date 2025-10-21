@@ -6,12 +6,12 @@ class CommonAdmissionTestMixin:
         self.partner_demo = self.env.ref("base.partner_demo")
 
         # create a project with_context so the right task_types are linked to the project
-        self.admission_project = (
+        self.admission_project_1 = (
             self.env["project.project"]
             .with_context(default_xx_is_admission=True, xx_admission_mode=True)
             .create(
                 {
-                    "name": "Admission Project",
+                    "name": "Admission Project 1",
                 }
             )
         )
@@ -19,16 +19,11 @@ class CommonAdmissionTestMixin:
         # get the task types for admission
         self.task_types = self.env["project.task.type"].search([("xx_for_admission", "=", True)])
 
-        self.survey = self.env["survey.survey"].create(
-            {
-                "title": "Admission Survey",
-                "survey_type": "admission",
-            }
-        )
+        self.survey = self.env.ref("xx_admission.survey_admission_tags")
 
         self.admission_project_management_line_1 = self.env["xx.admission.management.line"].create(
             {
-                "project_id": self.admission_project.id,
+                "project_id": self.admission_project_1.id,
                 "survey_id": self.survey.id,
             }
         )
@@ -37,7 +32,7 @@ class CommonAdmissionTestMixin:
         self.project_task_1 = self.env["project.task"].create(
             {
                 "partner_id": self.partner_portal.id,
-                "project_id": self.admission_project.id,
+                "project_id": self.admission_project_1.id,
             }
         )
 

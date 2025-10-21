@@ -1,34 +1,16 @@
 from odoo.tests import HttpCase, tagged
 
-from odoo.addons.survey.tests.common import SurveyCase
+from ..tests.common import CommonAdmissionTestMixin
 
 
 @tagged("-at_install", "post_install")
-class SurveyAdmissionTagsTourTestCase(SurveyCase, HttpCase):
+class SurveyAdmissionTagsTourTestCase(CommonAdmissionTestMixin, HttpCase):
     def setUp(self):
         super().setUp()
-        self.partner_portal = self.env.ref("base.partner_demo_portal")
+        self._setup_admissions()
         self.survey = self.env.ref("xx_admission.survey_admission_tags")
 
-        self.project = (
-            self.env["project.project"]
-            .with_context(default_xx_is_admission=True, xx_admission_mode=True)
-            .create({"name": "Test Project"})
-        )
-        self.admission_project_management_line = self.env["xx.admission.management.line"].create(
-            {
-                "project_id": self.project.id,
-                "survey_id": self.survey.id,
-            }
-        )
-        self.project_task = self.env["project.task"].create(
-            {
-                "project_id": self.project.id,
-                "partner_id": self.partner_portal.id,
-            }
-        )
-
-        self.answer_token = self.project_task.xx_survey_user_input_ids[0].access_token
+        self.answer_token = self.project_task_1.xx_survey_user_input_ids[0].access_token
 
     def test_001_survey_admission_tags(self):
         # Run the survey as a portal user and get the updated contact
@@ -38,4 +20,17 @@ class SurveyAdmissionTagsTourTestCase(SurveyCase, HttpCase):
             login="portal",
             step_delay=500,
         )
-        self.assertEqual(len(self.project_task.xx_admission_tag_ids), 3)
+        self.assertEqual(len(self.project_task_1.xx_admission_tag_ids), 3)
+
+    def test_002_tags_name_create(self):
+        AdmissionTag = self.env["xx.admission.tag"]
+        tag_id, display_name = AdmissionTag.name_create("New Tag")
+        tag = AdmissionTag.browse(tag_id)
+        self.assertTrue(tag.exists())
+        self.assertEqual(tag.name, "New Tag")
+        self.assertEqual(display_name, tag.display_name)
+
+        existing_tag = AdmissionTag.create({"name": "Existing Tag"})
+        tag_id, display_name = AdmissionTag.name_create("Existing Tag")
+        self.assertEqual(tag_id, existing_tag.id)
+        self.assertEqual(display_name, existing_tag.display_name)

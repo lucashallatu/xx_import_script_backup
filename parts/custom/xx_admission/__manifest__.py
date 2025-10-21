@@ -19,9 +19,14 @@
         "views/survey_survey_views.xml",
         "views/survey_user_views.xml",
         "views/survey_question_views.xml",
+        "views/portal_templates.xml",
+        "views/survey_templates.xml",
     ],
     "demo": ["demo/survey_admission_tags_demo.xml"],
     "assets": {
+        "web.assets_frontend": [
+            "/xx_admission/static/src/js/admission_apply.esm.js",
+        ],
         "web.assets_tests": [
             "/xx_admission/static/tests/*",
         ],

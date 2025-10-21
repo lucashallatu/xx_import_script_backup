@@ -40,3 +40,12 @@ class ProjectTask(models.Model):
         for rec in self:
             if rec.project_id.xx_is_admission:
                 rec.name = rec.partner_id.name
+
+    def _compute_access_url(self):
+        super()._compute_access_url()
+        for task in self:
+            if task.xx_is_admission:
+                task.access_url = f"/my/applications/{task.id}"
+            else:
+                task.access_url = f"/my/tasks/{task.id}"
+        return

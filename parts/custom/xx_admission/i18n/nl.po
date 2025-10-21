@@ -16,6 +16,41 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admissions
+msgid "# Ref."
+msgstr ""
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admission
+msgid "<small class=\"text-end\">Stage:</small>"
+msgstr "<small class=\"text-end\">Fase:</small>"
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admissions
+msgid ""
+"<span id=\"admission_apply_loading\" class=\"spinner-border spinner-border-sm d-none\" role=\"status\" aria-hidden=\"true\"/>\n"
+"                            <span id=\"admission_apply_now\">Apply now</span>"
+msgstr ""
+"<span id=\"admission_apply_loading\" class=\"spinner-border spinner-border-sm d-none\" role=\"status\" aria-hidden=\"true\"/>\n"
+"                            <span id=\"admission_apply_now\">Nu aanvragen</span>"
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admission
+msgid ""
+"<strong>\n"
+"                                            Deadline:</strong>"
+msgstr ""
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admissions
+msgid ""
+"A detailed, formatted description to provide more information and context "
+"about this project. Use '/' to discover more features."
+msgstr ""
+"Een gedetailleerde en geformateerde omschrijving voor meer informatie en "
+"context over dit project. Gebruik '/' om meer functies te ontdekken."
+
+#. module: xx_admission
 #: model:ir.model.constraint,message:xx_admission.constraint_xx_admission_tag_name_uniq
 msgid "A tag with the same name already exists."
 msgstr "Er bestaat al een label met dezelfde naam."
@@ -112,9 +147,34 @@ msgid "Admissions"
 msgstr "Admissies"
 
 #. module: xx_admission
+#. odoo-javascript
+#: code:addons/xx_admission/static/src/js/admission_apply.esm.js:0
+msgid "An error occurred while processing your application. Please try again."
+msgstr ""
+"Er is een fout opgetreden tijdens het verwerken van uw aanvraag. Probeer het"
+" opnieuw."
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admissions
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_home_menu_admissions
+msgid "Applications"
+msgstr "Applicaties"
+
+#. module: xx_admission
+#. odoo-javascript
+#: code:addons/xx_admission/static/src/js/admission_apply.esm.js:0
+msgid "Applying..."
+msgstr "Aanvragen..."
+
+#. module: xx_admission
 #: model:project.task.type,name:xx_admission.admission_stage_assessment
 msgid "Assessment"
 msgstr ""
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admission
+msgid "Attachments"
+msgstr "Bijlagen"
 
 #. module: xx_admission
 #: model:ir.model.fields,field_description:xx_admission.field_xx_admission_tag__color
@@ -122,7 +182,12 @@ msgid "Color"
 msgstr "Kleur"
 
 #. module: xx_admission
-#: model:ir.ui.menu,name:xx_admission.menu_menu_admission_project_config
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admission
+msgid "Communication history"
+msgstr "Communicatiegeschiedenis"
+
+#. module: xx_admission
+#: model:ir.ui.menu,name:xx_admission.menu_menu_class_project_config
 msgid "Configuration"
 msgstr "Configuratie"
 
@@ -139,9 +204,19 @@ msgid "Created on"
 msgstr "Aangemaakt op"
 
 #. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admission
+msgid "Current stage of this application"
+msgstr "Huidige fase van deze aanvraag"
+
+#. module: xx_admission
 #: model:project.task.type,name:xx_admission.admission_stage_deferred
 msgid "Deferred"
 msgstr "Uitgesteld"
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admission
+msgid "Description"
+msgstr "Omschrijving"
 
 #. module: xx_admission
 #: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__display_name
@@ -153,6 +228,22 @@ msgstr "Weergavenaam"
 #: model:project.task.type,name:xx_admission.admission_stage_enrollment
 msgid "Enrollment"
 msgstr "Ingeschreven"
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_home_admissions
+msgid "Follow your application(s) progress"
+msgstr "Volg de voortgang van uw aanvraag(en)"
+
+#. module: xx_admission
+#: model:ir.model,name:xx_admission.model_ir_http
+msgid "HTTP Routing"
+msgstr "HTTP routing"
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.survey_page_fill
+#: model_terms:ir.ui.view,arch_db:xx_admission.survey_page_print
+msgid "Home"
+msgstr ""
 
 #. module: xx_admission
 #: model:ir.model.fields,field_description:xx_admission.field_xx_admission_management_line__id
@@ -189,8 +280,11 @@ msgid "Last Updated on"
 msgstr "Laatst bijgewerkt op"
 
 #. module: xx_admission
+#. odoo-python
+#: code:addons/xx_admission/controllers/portal.py:0
 #: model:ir.model.fields,field_description:xx_admission.field_xx_admission_tag__name
 #: model:survey.question,title:xx_admission.survey_admission_tags_q0
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admissions
 msgid "Name"
 msgstr "Naam"
 
@@ -216,9 +310,23 @@ msgid "Project"
 msgstr ""
 
 #. module: xx_admission
+#. odoo-python
+#: code:addons/xx_admission/controllers/portal.py:0
+msgid ""
+"Project ID is invalid. Please contact us at info@antwerpmanagementschool.be"
+msgstr ""
+"Project ID is niet correct. Gelieve ons te contacteren op "
+"info@antwerpmanagementschool.be"
+
+#. module: xx_admission
 #: model:project.task.type,name:xx_admission.admission_stage_proposal
 msgid "Proposal (Offer)"
 msgstr "Voorstel (aanbod)"
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admission
+msgid "Questionnaire"
+msgstr "Vragenlijst"
 
 #. module: xx_admission
 #: model:project.task.type,name:xx_admission.admission_stage_registration
@@ -230,6 +338,11 @@ msgstr "Registratie"
 #: model:ir.model.fields,field_description:xx_admission.field_xx_admission_tag__sequence
 msgid "Sequence"
 msgstr "Volgorde"
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admission
+msgid "Status"
+msgstr ""
 
 #. module: xx_admission
 #: model_terms:ir.ui.view,arch_db:xx_admission.quick_create_task_form
@@ -294,6 +407,13 @@ msgstr ""
 "projecten en taken."
 
 #. module: xx_admission
+#. odoo-python
+#: code:addons/xx_admission/controllers/portal.py:0
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_admissions
+msgid "Updated on"
+msgstr "Bijgewerkt op"
+
+#. module: xx_admission
 #: model:ir.model.fields,field_description:xx_admission.field_project_task_type__xx_for_admission
 msgid "Xx For Admission"
 msgstr ""
@@ -307,3 +427,8 @@ msgstr ""
 #: model:ir.model.fields,field_description:xx_admission.field_project_task__xx_survey_user_input_ids
 msgid "Xx Survey User Input"
 msgstr ""
+
+#. module: xx_admission
+#: model_terms:ir.ui.view,arch_db:xx_admission.portal_my_home_admissions
+msgid "Your Applications"
+msgstr "Jouw applicaties"
