@@ -5,3 +5,5 @@ from . import product_product
 from . import program
 from . import sale_order_line
 from . import program_class_line
+from . import sale_order
+from . import sale_order_template

@@ -28,7 +28,7 @@
                     string="Sync with Sales"
                     type="object"
                     groups="project.group_project_manager"
-                    invisible="not xx_is_class_project"
+                    invisible="not xx_is_class_project or xx_parent_ids"
                 />
             </xpath>
             <xpath expr="//group[group[field[@name='label_tasks']]]" position="inside">
@@ -74,7 +74,30 @@
                     string="Classes"
                     invisible="not xx_is_class_project"
                 >
-                    <field name="xx_program_class_line_ids">
+                    <field
+                        name="xx_program_class_line_ids"
+                        widget="section_and_note_one2many"
+                    >
+                        <form>
+                            <group>
+                                <field
+                                    name="xx_show_details"
+                                    invisible="display_type != 'line_section'"
+                                />
+                                <field
+                                    name="xx_show_section_subtotal"
+                                    invisible="display_type != 'line_section' or xx_show_details == True"
+                                />
+                                <field
+                                    name="xx_show_subtotal"
+                                    invisible="display_type != 'line_section' or xx_show_details != True"
+                                />
+                                <field
+                                    name="xx_show_line_amount"
+                                    invisible="display_type != 'line_section' or xx_show_details != True"
+                                />
+                            </group>
+                        </form>
                         <list editable="bottom" string="Classes">
                             <control>
                                 <create name="add_class_control" string="Add a class" />
@@ -86,12 +109,40 @@
                             </control>
                             <field name="display_type" column_invisible="1" />
                             <field name="sequence" widget="handle" />
-                            <field name="name" />
                             <field
                                 name="class_project_id"
                                 invisible="display_type"
-                                options="{'no_open': True, 'no_create': True}"
+                                options="{'no_create': True}"
                                 domain="[('xx_edition_id', '=', parent.xx_edition_id), ('id', '!=', parent.id), ('id', 'not in', parent.xx_child_ids)]"
+                            />
+                            <field name="name" />
+                            <field
+                                name="xx_show_details"
+                                widget="boolean_fa_icon"
+                                fa_icons='{"icon_true": "fa-eye", "icon_false": "fa-eye-slash"}'
+                                terminology='{"hover_true": "Switch to: details hidden", "hover_false": "Switch to: details shown"}'
+                                invisible="display_type != 'line_section'"
+                            />
+                            <field
+                                name="xx_show_section_subtotal"
+                                widget="boolean_fa_icon"
+                                fa_icons='{"icon_true": "fa-envelope-open", "icon_false": "fa-envelope"}'
+                                terminology='{"hover_true": "Switch to: section subtotal hidden", "hover_false": "Switch to: section subtotal shown"}'
+                                invisible="display_type != 'line_section' or xx_show_details == True"
+                            />
+                            <field
+                                name="xx_show_subtotal"
+                                widget="boolean_fa_icon"
+                                fa_icons='{"icon_true": "fa-plus-circle", "icon_false": "fa-minus-circle"}'
+                                terminology='{"hover_true": "Switch to: subtotal hidden", "hover_false": "Switch to: subtotal shown"}'
+                                invisible="display_type != 'line_section' or xx_show_details != True"
+                            />
+                            <field
+                                name="xx_show_line_amount"
+                                widget="boolean_fa_icon"
+                                fa_icons='{"icon_true": "fa-usd", "icon_false": "fa-toggle-off"}'
+                                terminology='{"hover_true": "Switch to: line amount hidden", "hover_false": "Switch to: line amount shown"}'
+                                invisible="display_type != 'line_section' or xx_show_details != True"
                             />
                         </list>
                     </field>
@@ -131,6 +182,15 @@
                         widget="statinfo"
                         string="Product"
                     />
+                </button>
+                <button
+                    class="oe_stat_button"
+                    type="object"
+                    name="action_view_sale_order_template"
+                    icon="fa-th-list"
+                    invisible="not xx_is_class_project or not xx_sale_order_template_id"
+                >
+                    <field name="xx_sale_order_template_id" widget="statinfo" />
                 </button>
             </xpath>
         </field>

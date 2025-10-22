@@ -4,6 +4,7 @@ from odoo import api, fields, models
 class ProgramCLassLine(models.Model):
     _name = "xx.program.class.line"
     _description = "Program Class Line"
+    _order = "sequence, id"
 
     name = fields.Text(
         string="Description",
@@ -32,6 +33,15 @@ class ProgramCLassLine(models.Model):
         string="Class",
         change_default=True,
     )
+
+    xx_show_details = fields.Boolean(string="Show Details", default=True)
+    xx_show_section_subtotal = fields.Boolean(
+        string="Show Section Subtotal",
+        default=True,
+        help="Uncheck this if you want to hide the subtotal on section part",
+    )
+    xx_show_subtotal = fields.Boolean(string="Show Subtotal", default=True)
+    xx_show_line_amount = fields.Boolean(string="Show Line Amount", default=True)
 
     @api.depends("class_project_id")
     def _compute_name(self):

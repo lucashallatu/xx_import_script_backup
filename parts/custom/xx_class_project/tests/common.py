@@ -57,6 +57,7 @@ class CommonClassProjectTestMixin:
                 "program_project_id": self.project.id,
                 "display_type": "line_section",
                 "name": "Section",
+                "xx_show_details": False,
             }
         )
 

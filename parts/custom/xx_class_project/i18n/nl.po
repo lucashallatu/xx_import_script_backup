@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-20 13:22+0000\n"
-"PO-Revision-Date: 2025-10-20 13:22+0000\n"
+"POT-Creation-Date: 2025-10-22 09:09+0000\n"
+"PO-Revision-Date: 2025-10-22 09:09+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -53,6 +53,7 @@ msgstr "Vak"
 #. module: xx_class_project
 #: model:ir.model.fields,field_description:xx_class_project.field_product_product__xx_class_project_id
 #: model:ir.model.fields,field_description:xx_class_project.field_product_template__xx_class_project_id
+#: model:ir.model.fields,field_description:xx_class_project.field_sale_order_template__xx_project_id
 msgid "Class Group"
 msgstr "Vakgroep"
 
@@ -131,13 +132,6 @@ msgstr "Studiepunten"
 #: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_ects_course
 msgid "ECTS Course"
 msgstr "Studiepunten vak"
-
-#. module: xx_class_project
-#: model:ir.model.fields.selection,name:xx_class_project.selection__project_project__xx_program_type__emba
-#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_edition__program_type__emba
-#: model:ir.model.fields.selection,name:xx_class_project.selection__xx_program__program_type__emba
-msgid "EMBA"
-msgstr ""
 
 #. module: xx_class_project
 #: model:ir.model.fields.selection,name:xx_class_project.selection__project_project__xx_program_type__exm
@@ -348,14 +342,31 @@ msgstr "Program's"
 
 #. module: xx_class_project
 #: model:ir.model,name:xx_class_project.model_project_project
+#: model:ir.model.fields,field_description:xx_class_project.field_sale_order__xx_project_id
 #: model:ir.model.fields,field_description:xx_class_project.field_sale_order_line__xx_project_id
 msgid "Project"
 msgstr ""
 
 #. module: xx_class_project
+#: model:ir.model,name:xx_class_project.model_sale_order_template
+#: model:ir.model.fields,field_description:xx_class_project.field_sale_order_template__name
+msgid "Quotation Template"
+msgstr "Offertesjabloon"
+
+#. module: xx_class_project
 #: model:ir.model.fields,help:xx_class_project.field_project_project__xx_pomc_product_id
 msgid "Relation to the product of this course unit."
 msgstr "Relatie naar het product van dit vak."
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_project_project__xx_sale_order_template_id
+msgid "Sale Order Template"
+msgstr "Verkoopordersjabloon"
+
+#. module: xx_class_project
+#: model:ir.model,name:xx_class_project.model_sale_order
+msgid "Sales Order"
+msgstr "Verkooporder"
 
 #. module: xx_class_project
 #: model:ir.model,name:xx_class_project.model_sale_order_line
@@ -372,6 +383,26 @@ msgstr "Sectie"
 #: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__sequence
 msgid "Sequence"
 msgstr "Volgorde"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__xx_show_details
+msgid "Show Details"
+msgstr "Toon details"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__xx_show_line_amount
+msgid "Show Line Amount"
+msgstr "Toon regel bedrag"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__xx_show_section_subtotal
+msgid "Show Section Subtotal"
+msgstr "Toon sectie subtotaal"
+
+#. module: xx_class_project
+#: model:ir.model.fields,field_description:xx_class_project.field_xx_program_class_line__xx_show_subtotal
+msgid "Show Subtotal"
+msgstr "Toon subtotaal"
 
 #. module: xx_class_project
 #: model_terms:ir.ui.view,arch_db:xx_class_project.edit_project
@@ -421,6 +452,11 @@ msgstr "Hoeveelheid studiepunten van de opleiding."
 #: model:ir.model.fields,help:xx_class_project.field_xx_program__program_type
 msgid "Type of study program."
 msgstr "Type studieprogramma."
+
+#. module: xx_class_project
+#: model:ir.model.fields,help:xx_class_project.field_xx_program_class_line__xx_show_section_subtotal
+msgid "Uncheck this if you want to hide the subtotal on section part"
+msgstr "Schakel dit uit als u het subtotaal op sectieonderdeel wilt verbergen"
 
 #. module: xx_class_project
 #: model:ir.model.fields.selection,name:xx_class_project.selection__project_project__xx_program_type__ephd

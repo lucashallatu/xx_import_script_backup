@@ -57,6 +57,11 @@ class Project(models.Model):
         string="Program Class Lines",
     )
 
+    xx_sale_order_template_id = fields.Many2one(
+        comodel_name="sale.order.template",
+        string="Sale Order Template",
+    )
+
     def _compute_student_sale_order_ids(self):
         for rec in self:
             sale_orders = self.env["sale.order"].search(
@@ -152,5 +157,101 @@ class Project(models.Model):
             ],
         }
 
+    def _copy_translations(self, source_record, target_record, field_name="name"):
+        """Copy translations from source record's field to target record's field.
+
+        :param source_record: Record to copy translations from
+        :param target_record: Record to copy translations to
+        :param field_name: Name of the field to copy translations for
+        """
+        source_field = source_record._fields[field_name]
+        translations = source_field._get_stored_translations(source_record)
+        if translations:
+            for lang_code, trans_value in translations.items():
+                target_record.with_context(lang=lang_code)[field_name] = trans_value
+
     def action_sync_with_sales(self):
-        pass
+        for project in self:
+            if not project.xx_pomc_product_id:
+                continue
+            # Find or create the sale order template linked to this project
+            sale_order_template = self.env["sale.order.template"].search(
+                [
+                    ("xx_project_id", "=", project.id),
+                ]
+            )
+            if not sale_order_template:
+                sale_order_template = self.env["sale.order.template"].create(
+                    {"name": project.name, "xx_project_id": project.id}
+                )
+
+            # Make sure the sale order template name is in sync
+            # with the project name and it's translations
+            self._copy_translations(project, sale_order_template)
+
+            # Unlink all existing lines to start from a clean state
+            sale_order_template.sale_order_template_line_ids.unlink()
+
+            # Create first line with the project's product
+            project_product = self.env["sale.order.template.line"].create(
+                {
+                    "sale_order_template_id": sale_order_template.id,
+                    "product_id": project.xx_pomc_product_id.id,
+                    "name": project.xx_pomc_product_id.name,
+                    "product_uom_qty": 1,
+                    "product_uom_id": project.xx_pomc_product_id.uom_id.id,
+                    "sequence": 1,
+                }
+            )
+
+            # Make sure the product name of the sale order template line
+            # is in sync with the product name and it's translations
+            self._copy_translations(project.xx_pomc_product_id.product_tmpl_id, project_product)
+
+            # Create sale order template lines from program_class_lines
+            for program_line in project.xx_program_class_line_ids:
+                sot_line = False
+                # Handle section lines
+                if program_line.display_type and program_line.display_type == "line_section":
+                    sot_line = self.env["sale.order.template.line"].create(
+                        {
+                            "sale_order_template_id": sale_order_template.id,
+                            "display_type": "line_section",
+                            "name": program_line.name,
+                            "sequence": program_line.sequence,
+                            "xx_show_details": program_line.xx_show_details,
+                            "xx_show_section_subtotal": program_line.xx_show_section_subtotal,
+                            "xx_show_subtotal": program_line.xx_show_subtotal,
+                            "xx_show_line_amount": program_line.xx_show_line_amount,
+                        }
+                    )
+                else:
+                    # Handle normal product lines, use the product linked to the class project
+                    class_product = program_line.class_project_id.xx_pomc_product_id
+                    if class_product:
+                        sot_line = self.env["sale.order.template.line"].create(
+                            {
+                                "sale_order_template_id": sale_order_template.id,
+                                "product_id": class_product.id,
+                                "name": program_line.name,
+                                "product_uom_qty": 1,
+                                "product_uom_id": class_product.uom_id.id,
+                                "sequence": program_line.sequence,
+                            }
+                        )
+                if sot_line:
+                    # Make sure the sale order template line name is in sync
+                    # with the program line name and it's translations
+                    self._copy_translations(program_line, sot_line)
+            # Link the sale order template to the project
+            project.xx_sale_order_template_id = sale_order_template
+
+    def action_view_sale_order_template(self):
+        self.ensure_one()
+        return {
+            "type": "ir.actions.act_window",
+            "name": "Sale Order Template",
+            "res_model": "sale.order.template",
+            "view_mode": "form",
+            "res_id": self.xx_sale_order_template_id.id,
+        }

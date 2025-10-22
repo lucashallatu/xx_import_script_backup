@@ -7,7 +7,8 @@
     "license": "LGPL-3",
     "depends": [
         "xx_base",
-        "xx_sale",  # kept getting an error that xx_order_type was not found on sale.order
+        "xx_sale",  # kept getting an error that xx_order_type was not found on sale.order,
+        "xx_sale_layout_category_hide_detail",
     ],
     "data": [
         "security/ir.model.access.csv",
@@ -18,6 +19,7 @@
         "views/project_menus.xml",
         "views/product_views.xml",
         "views/course_overview_views.xml",
+        "views/sale_order_template_views.xml",
     ],
     "installable": True,
 }
