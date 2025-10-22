@@ -20,5 +20,5 @@ class SurveyUserInput(models.Model):
                     ):
                         tags |= user_input_line.suggested_answer_id.xx_admission_tag_ids
                     if tags:
-                        user_input.xx_project_task_id.xx_admission_tag_ids = tags
+                        user_input.xx_project_task_id.xx_admission_tag_ids |= tags
         return res
